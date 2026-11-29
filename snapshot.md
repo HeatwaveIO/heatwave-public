@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-11-29T18:43:33Z
+# Heatwave public snapshot 2026-11-29T18:48:31Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,9 +8,9 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-11-29T18:42:55+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-11-29T18:47:55+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
-| coinbase | SHADOW (real orders blocked) | 11.046% |  | 0 | 2026-11-29T18:41:30Z |  |
+| coinbase | SHADOW (real orders blocked) | 11.126% |  | 0 | 2026-11-29T18:46:30Z |  |
 
 ## Open Propr positions
 
@@ -37,6 +37,6 @@ qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor take
 | 2026-11-29T09:00Z | ZEC | SHORT | 11 | 2.851 | 4.072 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-11-29T09:00Z | AVAX | SHORT | 12 | 2.571 | 2.11 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-11-29T13:00Z | OP | LONG | 1 | 4.488 | 2.083 | unknown (account read failed) | unknown (account read failed) | closed 2.9797R |
-| 2026-11-29T14:00Z | BNB | LONG | 1 | 4.587 | 1.697 | unknown (account read failed) | unknown (account read failed) | open 0.17R so far |
+| 2026-11-29T14:00Z | BNB | LONG | 1 | 4.587 | 1.697 | unknown (account read failed) | unknown (account read failed) | open 0.172R so far |
 | 2026-11-29T14:00Z | BTC | LONG | 2 | 3.543 | 2.079 | unknown (account read failed) | unknown (account read failed) |  |
 
