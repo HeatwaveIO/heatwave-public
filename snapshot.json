@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T11:58:37Z",
+ "generated_utc": "2026-11-30T12:03:37Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-11-30T11:57:54+00:00",
+   "last_cycle_utc": "2026-11-30T12:02:54+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -79,10 +79,9 @@
   }
  },
  "signal_scan_12h": {
-  "window": "2026-11-29T22:00Z .. 2026-11-30T11:00Z (decision times)",
+  "window": "2026-11-29T23:00Z .. 2026-11-30T12:00Z (decision times)",
   "rule": "qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side",
   "hours_with_data": {
-   "2026-11-29T22:00Z": 25,
    "2026-11-29T23:00Z": 25,
    "2026-11-30T00:00Z": 25,
    "2026-11-30T01:00Z": 25,
@@ -95,51 +94,10 @@
    "2026-11-30T08:00Z": 25,
    "2026-11-30T09:00Z": 25,
    "2026-11-30T10:00Z": 25,
-   "2026-11-30T11:00Z": 25
+   "2026-11-30T11:00Z": 25,
+   "2026-11-30T12:00Z": 25
   },
   "signals": [
-   {
-    "decision_utc": "2026-11-29T22:00Z",
-    "or_hour_utc": "21:00",
-    "coin": "BTC",
-    "side": "SHORT",
-    "rank": 1,
-    "rvol": 3.148,
-    "width_pct": 1.745,
-    "level": 59202.0,
-    "stop": 60235.0,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    },
-    "replay_be075": {
-     "status": "closed",
-     "entry_utc": "2026-11-29T23:16Z",
-     "entry": 59111.0,
-     "exit_utc": "2026-11-30T00:58Z",
-     "exit": 60235.0,
-     "exit_kind": "stop",
-     "breakeven_utc": null,
-     "net_R": -1.0684
-    }
-   },
-   {
-    "decision_utc": "2026-11-29T22:00Z",
-    "or_hour_utc": "21:00",
-    "coin": "DOT",
-    "side": "SHORT",
-    "rank": 2,
-    "rvol": 2.737,
-    "width_pct": 2.197,
-    "level": 0.62306,
-    "stop": 0.63675,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    }
-   },
    {
     "decision_utc": "2026-11-30T00:00Z",
     "or_hour_utc": "23:00",
