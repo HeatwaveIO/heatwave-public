@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T00:58:37Z",
+ "generated_utc": "2026-11-30T01:03:39Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-11-30T00:57:54+00:00",
+   "last_cycle_utc": "2026-11-30T01:02:57+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -79,10 +79,9 @@
   }
  },
  "signal_scan_12h": {
-  "window": "2026-11-29T11:00Z .. 2026-11-30T00:00Z (decision times)",
+  "window": "2026-11-29T12:00Z .. 2026-11-30T01:00Z (decision times)",
   "rule": "qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side",
   "hours_with_data": {
-   "2026-11-29T11:00Z": 25,
    "2026-11-29T12:00Z": 25,
    "2026-11-29T13:00Z": 25,
    "2026-11-29T14:00Z": 25,
@@ -95,7 +94,8 @@
    "2026-11-29T21:00Z": 25,
    "2026-11-29T22:00Z": 25,
    "2026-11-29T23:00Z": 25,
-   "2026-11-30T00:00Z": 25
+   "2026-11-30T00:00Z": 25,
+   "2026-11-30T01:00Z": 25
   },
   "signals": [
    {
@@ -256,16 +256,14 @@
      "propr_h6": "unknown (account read failed)"
     },
     "replay_be075": {
-     "status": "open",
+     "status": "closed",
      "entry_utc": "2026-11-29T23:16Z",
      "entry": 59111.0,
-     "exit_utc": null,
-     "exit": null,
-     "exit_kind": null,
+     "exit_utc": "2026-11-30T00:58Z",
+     "exit": 60235.0,
+     "exit_kind": "stop",
      "breakeven_utc": null,
-     "net_R": null,
-     "mark": 60115.0,
-     "r_so_far": -0.893
+     "net_R": -1.0684
     }
    },
    {
@@ -308,8 +306,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 60115.0,
-     "r_so_far": 0.15
+     "mark": 60158.0,
+     "r_so_far": 0.186
     }
    },
    {
