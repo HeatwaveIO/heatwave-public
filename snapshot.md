@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-11-30T03:58:34Z
+# Heatwave public snapshot 2026-11-30T04:03:37Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,7 +8,7 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-11-30T03:57:55+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-11-30T04:02:55+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
 | coinbase | SHADOW (real orders blocked) | 8.972% |  | 0 | 2026-11-30T03:56:30Z |  |
 
@@ -17,20 +17,18 @@ percent of each account's start and R; no dollar amounts, no account IDs
 | Account | Coin | Side | Entry | Mark | R | BE trigger | BE moved | Time exit | Stop order | TP order |
 |---|---|---|---|---|---|---|---|---|---|---|
 
-## Signal scan 2026-11-29T14:00Z .. 2026-11-30T03:00Z (decision times)
+## Signal scan 2026-11-29T15:00Z .. 2026-11-30T04:00Z (decision times)
 
 qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side
 
 | Decision | Coin | Side | Rank | RVOL | Width % | propr_2s | propr_h6 | Replay be075 |
 |---|---|---|---|---|---|---|---|---|
-| 2026-11-29T14:00Z | BNB | LONG | 1 | 4.587 | 1.697 | unknown (account read failed) | unknown (account read failed) | closed -1.0652R |
-| 2026-11-29T14:00Z | BTC | LONG | 2 | 3.543 | 2.079 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-11-29T19:00Z | kPEPE | LONG | 1 | 6.162 | 1.692 | unknown (account read failed) | unknown (account read failed) | none |
 | 2026-11-29T19:00Z | INJ | LONG | 2 | 3.992 | 2.011 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-11-29T19:00Z | BNB | LONG | 3 | 3.823 | 1.537 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-11-29T19:00Z | BTC | LONG | 4 | 3.28 | 1.755 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-11-29T22:00Z | BTC | SHORT | 1 | 3.148 | 1.745 | unknown (account read failed) | unknown (account read failed) | closed -1.0684R |
 | 2026-11-29T22:00Z | DOT | SHORT | 2 | 2.737 | 2.197 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-11-30T00:00Z | BTC | LONG | 1 | 2.874 | 2.2 | unknown (account read failed) | unknown (account read failed) | open 0.427R so far |
+| 2026-11-30T00:00Z | BTC | LONG | 1 | 2.874 | 2.2 | unknown (account read failed) | unknown (account read failed) | open 0.436R so far |
 | 2026-11-30T00:00Z | DOT | SHORT | 1 | 3.242 | 2.715 | unknown (account read failed) | unknown (account read failed) | pending |
 
