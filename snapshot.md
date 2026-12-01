@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-01T18:03:35Z
+# Heatwave public snapshot 2026-12-01T18:08:33Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,7 +8,7 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-01T18:02:55+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-01T18:07:56+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
 | coinbase | SHADOW (real orders blocked) | 10.312% |  | 0 | 2026-12-01T17:56:31Z |  |
 
@@ -24,5 +24,5 @@ qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor take
 | Decision | Coin | Side | Rank | RVOL | Width % | propr_2s | propr_h6 | Replay be075 |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-01T12:00Z | ENA | LONG | 1 | 5.71 | 2.045 | unknown (account read failed) | unknown (account read failed) | closed -1.0391R |
-| 2026-12-01T14:00Z | kPEPE | SHORT | 1 | 2.607 | 2.61 | unknown (account read failed) | unknown (account read failed) | open 0.344R so far |
+| 2026-12-01T14:00Z | kPEPE | SHORT | 1 | 2.607 | 2.61 | unknown (account read failed) | unknown (account read failed) | open 0.29R so far |
 
