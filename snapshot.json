@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T20:53:31Z",
+ "generated_utc": "2026-12-01T20:58:37Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-01T20:52:54+00:00",
+   "last_cycle_utc": "2026-12-01T20:57:57+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -36,46 +36,46 @@
    "orb_exec_last": {
     "type": "intent",
     "day": "2026-12-01",
-    "at": "2026-12-01T16:11:01+00:00"
+    "at": "2026-12-01T20:56:02+00:00"
    },
    "configA_sleeve": {
     "version": "orbA.1",
-    "at": "2026-12-01T20:51:02+00:00",
+    "at": "2026-12-01T20:56:02+00:00",
     "day": "2026-12-01",
     "picks": [
      "NBIS",
      "SOXL"
     ],
-    "equity_pct_vs_sleeve_start": 22.401,
-    "closed": 14,
+    "equity_pct_vs_sleeve_start": 21.618,
+    "closed": 16,
     "legs": {
      "NBIS": {
       "day": "2026-12-01",
-      "status": "open",
+      "status": "closed",
       "limit": 106.14,
       "fill": 106.132,
       "stop": 97.74,
       "target": 118.72,
-      "exit": null,
-      "exit_why": null,
-      "net_R": null,
+      "exit": 103.508,
+      "exit_why": "time",
+      "net_R": -0.313,
       "oid": "3f2b10a8-2884-4099-97d3-a5d6439d3281",
-      "stop_oid": "27188c26-8a77-4d93-b538-f5696d99534e",
-      "exit_oid": null
+      "stop_oid": null,
+      "exit_oid": "2fdc6a24-e9aa-4c88-bb5e-979c7697d4bc"
      },
      "SOXL": {
       "day": "2026-12-01",
-      "status": "open",
+      "status": "closed",
       "limit": 44.13,
       "fill": 44.108,
       "stop": 41.24,
       "target": 48.41,
-      "exit": null,
-      "exit_why": null,
-      "net_R": null,
+      "exit": 45.632,
+      "exit_why": "time",
+      "net_R": 0.531,
       "oid": "346dc273-6102-466d-9fdc-6f0898cd9f20",
-      "stop_oid": "e2a512bc-b0c3-477c-88bb-7ae7bb7d2e9e",
-      "exit_oid": null
+      "stop_oid": null,
+      "exit_oid": "b1bf768b-57f4-4b8a-bbf7-9042dd83af18"
      }
     }
    }
@@ -83,8 +83,8 @@
   "coinbase": {
    "account": "coinbase",
    "mode": "SHADOW (real orders blocked)",
-   "as_of": "2026-12-01T20:51:30Z",
-   "equity_pct_vs_start": 11.35,
+   "as_of": "2026-12-01T20:56:30Z",
+   "equity_pct_vs_start": 10.96,
    "open": 0,
    "closed": 24,
    "wins": 11,
@@ -162,8 +162,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 0.003528,
-     "r_so_far": 0.376
+     "mark": 0.003527,
+     "r_so_far": 0.387
     }
    }
   ]
