@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T07:33:35Z",
+ "generated_utc": "2026-12-01T07:38:37Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-01T07:32:57+00:00",
+   "last_cycle_utc": "2026-12-01T07:37:56+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -54,8 +54,8 @@
   "coinbase": {
    "account": "coinbase",
    "mode": "SHADOW (real orders blocked)",
-   "as_of": "2026-12-01T07:31:30Z",
-   "equity_pct_vs_start": 9.28,
+   "as_of": "2026-12-01T07:36:30Z",
+   "equity_pct_vs_start": 9.43,
    "open": 0,
    "closed": 23,
    "wins": 10,
@@ -107,8 +107,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 846.06,
-     "r_so_far": 0.085
+     "mark": 845.89,
+     "r_so_far": 0.082
     }
    },
    {
@@ -151,8 +151,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 846.06,
-     "r_so_far": -0.134
+     "mark": 845.89,
+     "r_so_far": -0.14
     }
    },
    {
