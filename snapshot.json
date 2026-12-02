@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T21:58:40Z",
+ "generated_utc": "2026-12-02T22:03:34Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-02T21:57:55+00:00",
+   "last_cycle_utc": "2026-12-02T22:02:54+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -63,10 +63,9 @@
   }
  },
  "signal_scan_12h": {
-  "window": "2026-12-02T08:00Z .. 2026-12-02T21:00Z (decision times)",
+  "window": "2026-12-02T09:00Z .. 2026-12-02T22:00Z (decision times)",
   "rule": "qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side",
   "hours_with_data": {
-   "2026-12-02T08:00Z": 25,
    "2026-12-02T09:00Z": 25,
    "2026-12-02T10:00Z": 25,
    "2026-12-02T11:00Z": 25,
@@ -79,7 +78,8 @@
    "2026-12-02T18:00Z": 25,
    "2026-12-02T19:00Z": 25,
    "2026-12-02T20:00Z": 25,
-   "2026-12-02T21:00Z": 25
+   "2026-12-02T21:00Z": 25,
+   "2026-12-02T22:00Z": 25
   },
   "signals": [
    {
@@ -119,6 +119,58 @@
     "level": 3.4342,
     "stop": 3.1204,
     "in_core_hours": true,
+    "accounts": {
+     "propr_2s": "unknown (account read failed)",
+     "propr_h6": "unknown (account read failed)"
+    },
+    "replay_be075": {
+     "status": "pending",
+     "entry_utc": null,
+     "entry": null,
+     "exit_utc": null,
+     "exit": null,
+     "exit_kind": null,
+     "breakeven_utc": null,
+     "net_R": null
+    }
+   },
+   {
+    "decision_utc": "2026-12-02T22:00Z",
+    "or_hour_utc": "21:00",
+    "coin": "NEAR",
+    "side": "LONG",
+    "rank": 1,
+    "rvol": 3.897,
+    "width_pct": 3.301,
+    "level": 3.3533,
+    "stop": 3.2426,
+    "in_core_hours": false,
+    "accounts": {
+     "propr_2s": "unknown (account read failed)",
+     "propr_h6": "unknown (account read failed)"
+    },
+    "replay_be075": {
+     "status": "pending",
+     "entry_utc": null,
+     "entry": null,
+     "exit_utc": null,
+     "exit": null,
+     "exit_kind": null,
+     "breakeven_utc": null,
+     "net_R": null
+    }
+   },
+   {
+    "decision_utc": "2026-12-02T22:00Z",
+    "or_hour_utc": "21:00",
+    "coin": "ADA",
+    "side": "SHORT",
+    "rank": 1,
+    "rvol": 2.988,
+    "width_pct": 1.861,
+    "level": 0.14454,
+    "stop": 0.14723,
+    "in_core_hours": false,
     "accounts": {
      "propr_2s": "unknown (account read failed)",
      "propr_h6": "unknown (account read failed)"
