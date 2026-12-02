@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T15:28:32Z",
+ "generated_utc": "2026-12-02T15:33:35Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-02T15:27:54+00:00",
+   "last_cycle_utc": "2026-12-02T15:32:57+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -34,15 +34,17 @@
    "equity_pct_vs_start": -0.51,
    "closed": 1,
    "orb_exec_last": {
-    "type": "eod_hybrid",
-    "day": "2026-12-01",
-    "at": "2026-12-01T21:21:06+00:00"
+    "type": "picks",
+    "day": "2026-12-02",
+    "at": "2026-12-02T15:31:56+00:00"
    },
    "configA_sleeve": {
     "version": "orbA.1",
-    "at": "2026-12-02T15:26:02+00:00",
+    "at": "2026-12-02T15:31:57+00:00",
     "day": "2026-12-02",
-    "picks": [],
+    "picks": [
+     "SOXS"
+    ],
     "equity_pct_vs_sleeve_start": 21.618,
     "closed": 16,
     "legs": {}
