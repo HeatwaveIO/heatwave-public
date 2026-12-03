@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-03T02:58:40Z
+# Heatwave public snapshot 2026-12-03T03:03:36Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,7 +8,7 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-03T02:57:54+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-03T03:02:58+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
 | coinbase | SHADOW (real orders blocked) | 6.046% |  | 0 | 2026-12-03T02:56:30Z |  |
 
@@ -17,7 +17,7 @@ percent of each account's start and R; no dollar amounts, no account IDs
 | Account | Coin | Side | Entry | Mark | R | BE trigger | BE moved | Time exit | Stop order | TP order |
 |---|---|---|---|---|---|---|---|---|---|---|
 
-## Signal scan 2026-12-02T13:00Z .. 2026-12-03T02:00Z (decision times)
+## Signal scan 2026-12-02T14:00Z .. 2026-12-03T03:00Z (decision times)
 
 qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side
 
@@ -25,7 +25,7 @@ qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor take
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-02T21:00Z | NEAR | LONG | 1 | 6.055 | 9.137 | unknown (account read failed) | unknown (account read failed) | pending |
 | 2026-12-02T22:00Z | NEAR | LONG | 1 | 3.897 | 3.301 | unknown (account read failed) | unknown (account read failed) | pending |
-| 2026-12-02T22:00Z | ADA | SHORT | 1 | 2.988 | 1.861 | unknown (account read failed) | unknown (account read failed) | open -0.345R so far |
+| 2026-12-02T22:00Z | ADA | SHORT | 1 | 2.988 | 1.861 | unknown (account read failed) | unknown (account read failed) | open -0.329R so far |
 | 2026-12-03T00:00Z | DOT | SHORT | 1 | 3.467 | 1.875 | unknown (account read failed) | unknown (account read failed) | pending |
 | 2026-12-03T00:00Z | SUI | SHORT | 2 | 3.464 | 1.874 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-03T00:00Z | ARB | SHORT | 3 | 2.591 | 1.993 | unknown (account read failed) | unknown (account read failed) |  |
