@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T20:53:40Z",
+ "generated_utc": "2026-12-03T20:58:40Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-03T20:52:54+00:00",
+   "last_cycle_utc": "2026-12-03T20:57:58+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -36,32 +36,32 @@
    "orb_exec_last": {
     "type": "intent",
     "day": "2026-12-03",
-    "at": "2026-12-03T16:11:02+00:00"
+    "at": "2026-12-03T20:56:02+00:00"
    },
    "configA_sleeve": {
     "version": "orbA.1",
-    "at": "2026-12-03T20:51:03+00:00",
+    "at": "2026-12-03T20:56:03+00:00",
     "day": "2026-12-03",
     "picks": [
      "NBIS",
      "SOXL"
     ],
-    "equity_pct_vs_sleeve_start": 23.384,
-    "closed": 16,
+    "equity_pct_vs_sleeve_start": 23.496,
+    "closed": 17,
     "legs": {
      "NBIS": {
       "day": "2026-12-03",
-      "status": "open",
+      "status": "closed",
       "limit": 110.85,
       "fill": 110.848,
       "stop": 102.81,
       "target": 122.905,
-      "exit": null,
-      "exit_why": null,
-      "net_R": null,
+      "exit": 114.988,
+      "exit_why": "time",
+      "net_R": 0.515,
       "oid": "dd0d2e9e-5842-4a0d-a2f2-27fe55e68a89",
-      "stop_oid": "f3ac333a-75c8-4d2a-9c57-e79ee50cc09e",
-      "exit_oid": null
+      "stop_oid": null,
+      "exit_oid": "7a5bed41-ddfc-4898-b6db-ffa3ec736027"
      },
      "SOXL": {
       "day": "2026-12-03",
@@ -83,8 +83,8 @@
   "coinbase": {
    "account": "coinbase",
    "mode": "SHADOW (real orders blocked)",
-   "as_of": "2026-12-03T20:51:30Z",
-   "equity_pct_vs_start": 6.17,
+   "as_of": "2026-12-03T20:56:30Z",
+   "equity_pct_vs_start": 5.992,
    "open": 0,
    "closed": 26,
    "wins": 11,
@@ -1464,8 +1464,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-03T13:48Z",
      "net_R": null,
-     "mark": 3.3489,
-     "r_so_far": 0.791
+     "mark": 3.3751,
+     "r_so_far": 0.975
     }
    },
    {
@@ -1954,8 +1954,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 3.3489,
-     "r_so_far": -0.299
+     "mark": 3.3751,
+     "r_so_far": -0.226
     }
    },
    {
@@ -2152,8 +2152,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 928.2,
-     "r_so_far": 0.36
+     "mark": 935.8,
+     "r_so_far": 0.423
     }
    },
    {
@@ -2228,8 +2228,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 514.32,
-     "r_so_far": -0.562
+     "mark": 514.35,
+     "r_so_far": -0.564
     }
    },
    {
@@ -2304,8 +2304,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 928.2,
-     "r_so_far": 0.416
+     "mark": 935.8,
+     "r_so_far": 0.539
     }
    },
    {
@@ -2332,8 +2332,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 52478.0,
-     "r_so_far": -0.125
+     "mark": 52549.0,
+     "r_so_far": -0.151
     }
    },
    {
@@ -2470,8 +2470,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 40.054,
-     "r_so_far": -0.386
+     "mark": 40.131,
+     "r_so_far": -0.47
     }
    },
    {
