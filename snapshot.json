@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T21:23:40Z",
+ "generated_utc": "2026-12-03T21:28:37Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-03T21:22:58+00:00",
+   "last_cycle_utc": "2026-12-03T21:27:55+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -83,8 +83,8 @@
   "coinbase": {
    "account": "coinbase",
    "mode": "SHADOW (real orders blocked)",
-   "as_of": "2026-12-03T21:21:30Z",
-   "equity_pct_vs_start": 5.112,
+   "as_of": "2026-12-03T21:26:30Z",
+   "equity_pct_vs_start": 4.514,
    "open": 0,
    "closed": 26,
    "wins": 10,
@@ -1092,8 +1092,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-03T13:48Z",
      "net_R": null,
-     "mark": 3.5109,
-     "r_so_far": 1.926
+     "mark": 3.4845,
+     "r_so_far": 1.741
     }
    },
    {
@@ -1582,8 +1582,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 3.5109,
-     "r_so_far": 0.155
+     "mark": 3.4845,
+     "r_so_far": 0.081
     }
    },
    {
@@ -1780,8 +1780,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 963.02,
-     "r_so_far": 0.65
+     "mark": 943.05,
+     "r_so_far": 0.484
     }
    },
    {
@@ -1930,8 +1930,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-03T21:18Z",
      "net_R": null,
-     "mark": 963.02,
-     "r_so_far": 0.98
+     "mark": 943.05,
+     "r_so_far": 0.657
     }
    },
    {
@@ -1958,8 +1958,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 54058.0,
-     "r_so_far": -0.724
+     "mark": 53858.0,
+     "r_so_far": -0.648
     }
    },
    {
@@ -2130,14 +2130,16 @@
      "propr_h6": "unknown (account read failed)"
     },
     "replay_be075": {
-     "status": "pending",
-     "entry_utc": null,
-     "entry": null,
+     "status": "open",
+     "entry_utc": "2026-12-03T21:26Z",
+     "entry": 945.38,
      "exit_utc": null,
      "exit": null,
      "exit_kind": null,
      "breakeven_utc": null,
-     "net_R": null
+     "net_R": null,
+     "mark": 943.05,
+     "r_so_far": -0.028
     }
    },
    {
@@ -2342,14 +2344,16 @@
      "propr_h6": "unknown (account read failed)"
     },
     "replay_be075": {
-     "status": "pending",
-     "entry_utc": null,
-     "entry": null,
+     "status": "open",
+     "entry_utc": "2026-12-03T21:25Z",
+     "entry": 946.52,
      "exit_utc": null,
      "exit": null,
      "exit_kind": null,
      "breakeven_utc": null,
-     "net_R": null
+     "net_R": null,
+     "mark": 943.05,
+     "r_so_far": -0.064
     }
    },
    {
@@ -2442,14 +2446,16 @@
      "propr_h6": "unknown (account read failed)"
     },
     "replay_be075": {
-     "status": "pending",
-     "entry_utc": null,
-     "entry": null,
+     "status": "open",
+     "entry_utc": "2026-12-03T21:26Z",
+     "entry": 69.35,
      "exit_utc": null,
      "exit": null,
      "exit_kind": null,
      "breakeven_utc": null,
-     "net_R": null
+     "net_R": null,
+     "mark": 69.065,
+     "r_so_far": -0.091
     }
    },
    {
