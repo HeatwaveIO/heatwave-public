@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T03:03:32Z",
+ "generated_utc": "2026-12-04T03:08:40Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-04T03:02:58+00:00",
+   "last_cycle_utc": "2026-12-04T03:07:58+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -684,8 +684,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 924.46,
-     "r_so_far": -0.252
+     "mark": 928.34,
+     "r_so_far": -0.205
     }
    },
    {
@@ -898,8 +898,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 924.46,
-     "r_so_far": -0.405
+     "mark": 928.34,
+     "r_so_far": -0.334
     }
    },
    {
@@ -1000,8 +1000,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 68.219,
-     "r_so_far": -0.361
+     "mark": 68.745,
+     "r_so_far": -0.193
     }
    },
    {
@@ -1304,8 +1304,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 52096.0,
-     "r_so_far": -0.048
+     "mark": 52450.0,
+     "r_so_far": -0.181
     }
    },
    {
@@ -1406,8 +1406,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-04T02:19Z",
      "net_R": null,
-     "mark": 52096.0,
-     "r_so_far": 0.775
+     "mark": 52450.0,
+     "r_so_far": 0.498
     }
    },
    {
@@ -1460,8 +1460,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 52096.0,
-     "r_so_far": 0.17
+     "mark": 52450.0,
+     "r_so_far": -0.1
     }
    }
   ]
