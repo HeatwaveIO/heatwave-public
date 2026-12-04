@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T05:13:40Z",
+ "generated_utc": "2026-12-04T05:18:39Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-04T05:12:56+00:00",
+   "last_cycle_utc": "2026-12-04T05:17:54+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -83,8 +83,8 @@
   "coinbase": {
    "account": "coinbase",
    "mode": "SHADOW (real orders blocked)",
-   "as_of": "2026-12-04T04:56:30Z",
-   "equity_pct_vs_start": 7.644,
+   "as_of": "2026-12-04T05:16:30Z",
+   "equity_pct_vs_start": 7.804,
    "open": 0,
    "closed": 26,
    "wins": 11,
@@ -552,8 +552,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 902.44,
-     "r_so_far": -0.809
+     "mark": 904.68,
+     "r_so_far": -0.768
     }
    },
    {
@@ -654,8 +654,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 67.21,
-     "r_so_far": -0.682
+     "mark": 67.161,
+     "r_so_far": -0.698
     }
    },
    {
@@ -958,8 +958,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 51477.0,
-     "r_so_far": 0.184
+     "mark": 51557.0,
+     "r_so_far": 0.154
     }
    },
    {
@@ -1010,7 +1010,7 @@
      "propr_h6": "unknown (account read failed)"
     },
     "replay_be075": {
-     "status": "pending",
+     "status": "none",
      "entry_utc": null,
      "entry": null,
      "exit_utc": null,
@@ -1060,8 +1060,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-04T02:19Z",
      "net_R": null,
-     "mark": 51477.0,
-     "r_so_far": 1.26
+     "mark": 51557.0,
+     "r_so_far": 1.197
     }
    },
    {
@@ -1114,8 +1114,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 51477.0,
-     "r_so_far": 0.641
+     "mark": 51557.0,
+     "r_so_far": 0.58
     }
    }
   ]
