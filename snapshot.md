@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-04T14:13:40Z
+# Heatwave public snapshot 2026-12-04T14:18:37Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,9 +8,9 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-04T14:12:58+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-04T14:17:56+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
-| coinbase | SHADOW (real orders blocked) | 7.126% |  | 0 | 2026-12-04T13:56:30Z |  |
+| coinbase | SHADOW (real orders blocked) | 7.586% |  | 0 | 2026-12-04T14:16:30Z |  |
 
 ## Open Propr positions
 
@@ -26,7 +26,7 @@ qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor take
 | 2026-12-04T02:00Z | NEAR | LONG | 1 | 2.581 | 2.677 | unknown (account read failed) | unknown (account read failed) | none |
 | 2026-12-04T02:00Z | BTC | SHORT | 1 | 2.551 | 2.641 | unknown (account read failed) | unknown (account read failed) | closed 0.9065R |
 | 2026-12-04T06:00Z | ZEC | LONG | 1 | 2.52 | 2.525 | unknown (account read failed) | unknown (account read failed) | closed -1.0338R |
-| 2026-12-04T08:00Z | HYPE | LONG | 1 | 5.833 | 3.92 | unknown (account read failed) | unknown (account read failed) | pending |
+| 2026-12-04T08:00Z | HYPE | LONG | 1 | 5.833 | 3.92 | unknown (account read failed) | unknown (account read failed) | none |
 | 2026-12-04T08:00Z | ZEC | LONG | 2 | 2.605 | 2.175 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-04T08:00Z | BNB | SHORT | 1 | 7.363 | 1.925 | unknown (account read failed) | unknown (account read failed) | closed -1.0416R |
 | 2026-12-04T08:00Z | ADA | SHORT | 2 | 5.137 | 2.353 | unknown (account read failed) | unknown (account read failed) |  |
