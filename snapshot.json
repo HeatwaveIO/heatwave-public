@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T14:28:37Z",
+ "generated_utc": "2026-12-04T14:33:37Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-04T14:27:57+00:00",
+   "last_cycle_utc": "2026-12-04T14:32:56+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -40,51 +40,19 @@
    },
    "configA_sleeve": {
     "version": "orbA.1",
-    "at": "2026-12-03T20:56:03+00:00",
-    "day": "2026-12-03",
-    "picks": [
-     "NBIS",
-     "SOXL"
-    ],
+    "at": "2026-12-04T14:31:02+00:00",
+    "day": "2026-12-04",
+    "picks": [],
     "equity_pct_vs_sleeve_start": 23.496,
     "closed": 17,
-    "legs": {
-     "NBIS": {
-      "day": "2026-12-03",
-      "status": "closed",
-      "limit": 110.85,
-      "fill": 110.848,
-      "stop": 102.81,
-      "target": 122.905,
-      "exit": 114.988,
-      "exit_why": "time",
-      "net_R": 0.515,
-      "oid": "dd0d2e9e-5842-4a0d-a2f2-27fe55e68a89",
-      "stop_oid": null,
-      "exit_oid": "7a5bed41-ddfc-4898-b6db-ffa3ec736027"
-     },
-     "SOXL": {
-      "day": "2026-12-03",
-      "status": "expired",
-      "limit": 45.85,
-      "fill": null,
-      "stop": 42.72,
-      "target": null,
-      "exit": null,
-      "exit_why": null,
-      "net_R": null,
-      "oid": "ade72a05-5dca-45ad-9e5a-649440dfa623",
-      "stop_oid": null,
-      "exit_oid": null
-     }
-    }
+    "legs": {}
    }
   },
   "coinbase": {
    "account": "coinbase",
    "mode": "SHADOW (real orders blocked)",
-   "as_of": "2026-12-04T14:26:30Z",
-   "equity_pct_vs_start": 7.186,
+   "as_of": "2026-12-04T14:31:30Z",
+   "equity_pct_vs_start": 7.166,
    "open": 0,
    "closed": 26,
    "wins": 11,
@@ -840,14 +808,16 @@
      "propr_h6": "unknown (account read failed)"
     },
     "replay_be075": {
-     "status": "pending",
-     "entry_utc": null,
-     "entry": null,
+     "status": "open",
+     "entry_utc": "2026-12-04T14:31Z",
+     "entry": 0.07206,
      "exit_utc": null,
      "exit": null,
      "exit_kind": null,
      "breakeven_utc": null,
-     "net_R": null
+     "net_R": null,
+     "mark": 0.07193,
+     "r_so_far": 0.121
     }
    },
    {
