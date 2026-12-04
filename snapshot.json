@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T16:23:34Z",
+ "generated_utc": "2026-12-04T16:28:32Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-04T16:22:58+00:00",
+   "last_cycle_utc": "2026-12-04T16:27:56+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -40,13 +40,13 @@
    },
    "configA_sleeve": {
     "version": "orbA.1",
-    "at": "2026-12-04T16:21:03+00:00",
+    "at": "2026-12-04T16:26:03+00:00",
     "day": "2026-12-04",
     "picks": [
      "UVXY",
      "SOXS"
     ],
-    "equity_pct_vs_sleeve_start": 22.385,
+    "equity_pct_vs_sleeve_start": 22.544,
     "closed": 17,
     "legs": {
      "UVXY": {
@@ -69,8 +69,8 @@
   "coinbase": {
    "account": "coinbase",
    "mode": "SHADOW (real orders blocked)",
-   "as_of": "2026-12-04T16:21:30Z",
-   "equity_pct_vs_start": 8.162,
+   "as_of": "2026-12-04T16:26:30Z",
+   "equity_pct_vs_start": 8.222,
    "open": 0,
    "closed": 26,
    "wins": 11,
@@ -566,8 +566,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 0.13715,
-     "r_so_far": -0.206
+     "mark": 0.13674,
+     "r_so_far": -0.103
     }
    },
    {
@@ -700,8 +700,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-04T15:30Z",
      "net_R": null,
-     "mark": 0.80642,
-     "r_so_far": 0.516
+     "mark": 0.80525,
+     "r_so_far": 0.582
     }
    },
    {
@@ -786,8 +786,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-04T14:36Z",
      "net_R": null,
-     "mark": 0.07032,
-     "r_so_far": 1.626
+     "mark": 0.0703,
+     "r_so_far": 1.645
     }
    },
    {
@@ -846,8 +846,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 0.11127,
-     "r_so_far": -0.093
+     "mark": 0.11131,
+     "r_so_far": -0.108
     }
    },
    {
