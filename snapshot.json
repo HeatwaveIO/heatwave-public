@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T17:03:37Z",
+ "generated_utc": "2026-12-04T17:08:37Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-04T17:02:58+00:00",
+   "last_cycle_utc": "2026-12-04T17:07:56+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -40,13 +40,13 @@
    },
    "configA_sleeve": {
     "version": "orbA.1",
-    "at": "2026-12-04T17:01:03+00:00",
+    "at": "2026-12-04T17:06:02+00:00",
     "day": "2026-12-04",
     "picks": [
      "UVXY",
      "SOXS"
     ],
-    "equity_pct_vs_sleeve_start": 21.459,
+    "equity_pct_vs_sleeve_start": 21.644,
     "closed": 17,
     "legs": {
      "UVXY": {
@@ -566,8 +566,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 0.13696,
-     "r_so_far": -0.158
+     "mark": 0.13666,
+     "r_so_far": -0.083
     }
    },
    {
@@ -700,8 +700,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-04T15:30Z",
      "net_R": null,
-     "mark": 0.79969,
-     "r_so_far": 0.896
+     "mark": 0.797,
+     "r_so_far": 1.049
     }
    },
    {
@@ -786,8 +786,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-04T14:36Z",
      "net_R": null,
-     "mark": 0.07045,
-     "r_so_far": 1.505
+     "mark": 0.07033,
+     "r_so_far": 1.617
     }
    },
    {
@@ -846,8 +846,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 0.11139,
-     "r_so_far": -0.138
+     "mark": 0.1113,
+     "r_so_far": -0.104
     }
    },
    {
@@ -874,8 +874,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 0.12194,
-     "r_so_far": -0.218
+     "mark": 0.12185,
+     "r_so_far": -0.245
     }
    }
   ]
