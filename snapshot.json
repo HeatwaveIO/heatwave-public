@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T02:23:37Z",
+ "generated_utc": "2026-12-04T02:28:40Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-04T02:22:57+00:00",
+   "last_cycle_utc": "2026-12-04T02:27:58+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -83,8 +83,8 @@
   "coinbase": {
    "account": "coinbase",
    "mode": "SHADOW (real orders blocked)",
-   "as_of": "2026-12-04T02:21:30Z",
-   "equity_pct_vs_start": 6.568,
+   "as_of": "2026-12-04T02:26:30Z",
+   "equity_pct_vs_start": 6.668,
    "open": 0,
    "closed": 26,
    "wins": 11,
@@ -1088,8 +1088,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 939.95,
-     "r_so_far": -0.065
+     "mark": 942.62,
+     "r_so_far": -0.033
     }
    },
    {
@@ -1302,8 +1302,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 939.95,
-     "r_so_far": -0.121
+     "mark": 942.62,
+     "r_so_far": -0.072
     }
    },
    {
@@ -1404,8 +1404,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 68.669,
-     "r_so_far": -0.217
+     "mark": 68.6,
+     "r_so_far": -0.239
     }
    },
    {
@@ -1602,8 +1602,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 939.95,
-     "r_so_far": -0.6
+     "mark": 942.62,
+     "r_so_far": -0.537
     }
    },
    {
@@ -1810,8 +1810,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-04T02:19Z",
      "net_R": null,
-     "mark": 52294.0,
-     "r_so_far": 0.62
+     "mark": 52186.0,
+     "r_so_far": 0.705
     }
    },
    {
@@ -1856,14 +1856,16 @@
      "propr_h6": "unknown (account read failed)"
     },
     "replay_be075": {
-     "status": "pending",
-     "entry_utc": null,
-     "entry": null,
+     "status": "open",
+     "entry_utc": "2026-12-04T02:22Z",
+     "entry": 52319.0,
      "exit_utc": null,
      "exit": null,
      "exit_kind": null,
      "breakeven_utc": null,
-     "net_R": null
+     "net_R": null,
+     "mark": 52186.0,
+     "r_so_far": 0.101
     }
    }
   ]
