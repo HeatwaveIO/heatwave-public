@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T18:53:33Z",
+ "generated_utc": "2026-12-04T18:58:37Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-04T18:52:55+00:00",
+   "last_cycle_utc": "2026-12-04T18:57:58+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -40,13 +40,13 @@
    },
    "configA_sleeve": {
     "version": "orbA.1",
-    "at": "2026-12-04T18:51:03+00:00",
+    "at": "2026-12-04T18:56:03+00:00",
     "day": "2026-12-04",
     "picks": [
      "UVXY",
      "SOXS"
     ],
-    "equity_pct_vs_sleeve_start": 22.808,
+    "equity_pct_vs_sleeve_start": 23.007,
     "closed": 17,
     "legs": {
      "UVXY": {
@@ -69,8 +69,8 @@
   "coinbase": {
    "account": "coinbase",
    "mode": "SHADOW (real orders blocked)",
-   "as_of": "2026-12-04T18:51:30Z",
-   "equity_pct_vs_start": 8.762,
+   "as_of": "2026-12-04T18:56:30Z",
+   "equity_pct_vs_start": 8.842,
    "open": 0,
    "closed": 26,
    "wins": 11,
@@ -566,8 +566,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 0.13567,
-     "r_so_far": 0.165
+     "mark": 0.13467,
+     "r_so_far": 0.416
     }
    },
    {
@@ -700,8 +700,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-04T15:30Z",
      "net_R": null,
-     "mark": 0.78188,
-     "r_so_far": 1.904
+     "mark": 0.7788,
+     "r_so_far": 2.079
     }
    },
    {
@@ -844,8 +844,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 0.11071,
-     "r_so_far": 0.116
+     "mark": 0.11039,
+     "r_so_far": 0.235
     }
    },
    {
@@ -898,8 +898,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 0.60956,
-     "r_so_far": -0.007
+     "mark": 0.60673,
+     "r_so_far": 0.215
     }
    }
   ]
