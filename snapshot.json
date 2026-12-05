@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T16:58:33Z",
+ "generated_utc": "2026-12-05T17:03:37Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-05T16:57:56+00:00",
+   "last_cycle_utc": "2026-12-05T17:02:59+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -79,10 +79,9 @@
   }
  },
  "signal_scan_12h": {
-  "window": "2026-12-05T03:00Z .. 2026-12-05T16:00Z (decision times)",
+  "window": "2026-12-05T04:00Z .. 2026-12-05T17:00Z (decision times)",
   "rule": "qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side",
   "hours_with_data": {
-   "2026-12-05T03:00Z": 25,
    "2026-12-05T04:00Z": 25,
    "2026-12-05T05:00Z": 25,
    "2026-12-05T06:00Z": 25,
@@ -95,285 +94,10 @@
    "2026-12-05T13:00Z": 25,
    "2026-12-05T14:00Z": 25,
    "2026-12-05T15:00Z": 25,
-   "2026-12-05T16:00Z": 25
+   "2026-12-05T16:00Z": 25,
+   "2026-12-05T17:00Z": 25
   },
   "signals": [
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "ZEC",
-    "side": "LONG",
-    "rank": 1,
-    "rvol": 5.264,
-    "width_pct": 9.346,
-    "level": 853.29,
-    "stop": 773.54,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    },
-    "replay_be075": {
-     "status": "closed",
-     "entry_utc": "2026-12-05T03:47Z",
-     "entry": 849.7,
-     "exit_utc": "2026-12-05T12:28Z",
-     "exit": 773.54,
-     "exit_kind": "stop",
-     "breakeven_utc": null,
-     "net_R": -1.0089
-    }
-   },
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "XLM",
-    "side": "SHORT",
-    "rank": 1,
-    "rvol": 17.917,
-    "width_pct": 3.209,
-    "level": 0.10096,
-    "stop": 0.1042,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    },
-    "replay_be075": {
-     "status": "none",
-     "entry_utc": null,
-     "entry": null,
-     "exit_utc": null,
-     "exit": null,
-     "exit_kind": null,
-     "breakeven_utc": null,
-     "net_R": null
-    }
-   },
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "TIA",
-    "side": "SHORT",
-    "rank": 2,
-    "rvol": 15.063,
-    "width_pct": 6.265,
-    "level": 0.22076,
-    "stop": 0.23459,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    }
-   },
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "ARB",
-    "side": "SHORT",
-    "rank": 3,
-    "rvol": 7.405,
-    "width_pct": 5.538,
-    "level": 0.09516,
-    "stop": 0.10043,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    }
-   },
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "APT",
-    "side": "SHORT",
-    "rank": 4,
-    "rvol": 5.063,
-    "width_pct": 4.494,
-    "level": 0.3004,
-    "stop": 0.3139,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    }
-   },
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "OP",
-    "side": "SHORT",
-    "rank": 5,
-    "rvol": 5.052,
-    "width_pct": 5.327,
-    "level": 0.05895,
-    "stop": 0.06209,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    }
-   },
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "BTC",
-    "side": "SHORT",
-    "rank": 6,
-    "rvol": 4.344,
-    "width_pct": 4.355,
-    "level": 43150.0,
-    "stop": 45029.0,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    }
-   },
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "SUI",
-    "side": "SHORT",
-    "rank": 7,
-    "rvol": 4.277,
-    "width_pct": 3.935,
-    "level": 0.53113,
-    "stop": 0.55203,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    }
-   },
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "HYPE",
-    "side": "SHORT",
-    "rank": 8,
-    "rvol": 3.996,
-    "width_pct": 4.194,
-    "level": 56.889,
-    "stop": 59.275,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    }
-   },
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "ETH",
-    "side": "SHORT",
-    "rank": 9,
-    "rvol": 3.928,
-    "width_pct": 3.433,
-    "level": 1360.4,
-    "stop": 1407.1,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    }
-   },
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "DOGE",
-    "side": "SHORT",
-    "rank": 10,
-    "rvol": 3.921,
-    "width_pct": 3.981,
-    "level": 0.044256,
-    "stop": 0.046018,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    }
-   },
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "NEAR",
-    "side": "SHORT",
-    "rank": 11,
-    "rvol": 3.554,
-    "width_pct": 5.065,
-    "level": 2.6514,
-    "stop": 2.7857,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    }
-   },
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "LINK",
-    "side": "SHORT",
-    "rank": 12,
-    "rvol": 3.28,
-    "width_pct": 3.771,
-    "level": 7.1917,
-    "stop": 7.4629,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    }
-   },
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "BNB",
-    "side": "SHORT",
-    "rank": 13,
-    "rvol": 3.234,
-    "width_pct": 3.449,
-    "level": 419.86,
-    "stop": 434.34,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    }
-   },
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "SOL",
-    "side": "SHORT",
-    "rank": 14,
-    "rvol": 3.178,
-    "width_pct": 3.73,
-    "level": 54.823,
-    "stop": 56.868,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    }
-   },
-   {
-    "decision_utc": "2026-12-05T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "WLD",
-    "side": "SHORT",
-    "rank": 15,
-    "rvol": 2.525,
-    "width_pct": 4.45,
-    "level": 0.18001,
-    "stop": 0.18802,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    }
-   },
    {
     "decision_utc": "2026-12-05T04:00Z",
     "or_hour_utc": "03:00",
@@ -1288,8 +1012,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 1311.4,
-     "r_so_far": -0.408
+     "mark": 1314.2,
+     "r_so_far": -0.432
     }
    },
    {
@@ -1902,8 +1626,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 0.05913,
-     "r_so_far": -0.82
+     "mark": 0.05925,
+     "r_so_far": -0.885
     }
    },
    {
@@ -1970,16 +1694,14 @@
      "propr_h6": "unknown (account read failed)"
     },
     "replay_be075": {
-     "status": "open",
+     "status": "closed",
      "entry_utc": "2026-12-05T16:37Z",
      "entry": 0.04196,
-     "exit_utc": null,
-     "exit": null,
-     "exit_kind": null,
+     "exit_utc": "2026-12-05T17:01Z",
+     "exit": 0.043445,
+     "exit_kind": "stop",
      "breakeven_utc": null,
-     "net_R": null,
-     "mark": 0.043183,
-     "r_so_far": -0.824
+     "net_R": -1.0226
     }
    },
    {
@@ -1992,6 +1714,128 @@
     "width_pct": 3.201,
     "level": 6.9225,
     "stop": 7.1441,
+    "in_core_hours": true,
+    "accounts": {
+     "propr_2s": "unknown (account read failed)",
+     "propr_h6": "unknown (account read failed)"
+    }
+   },
+   {
+    "decision_utc": "2026-12-05T17:00Z",
+    "or_hour_utc": "16:00",
+    "coin": "DOGE",
+    "side": "SHORT",
+    "rank": 1,
+    "rvol": 15.63,
+    "width_pct": 3.997,
+    "level": 0.041684,
+    "stop": 0.04335,
+    "in_core_hours": true,
+    "accounts": {
+     "propr_2s": "unknown (account read failed)",
+     "propr_h6": "unknown (account read failed)"
+    },
+    "replay_be075": {
+     "status": "pending",
+     "entry_utc": null,
+     "entry": null,
+     "exit_utc": null,
+     "exit": null,
+     "exit_kind": null,
+     "breakeven_utc": null,
+     "net_R": null
+    }
+   },
+   {
+    "decision_utc": "2026-12-05T17:00Z",
+    "or_hour_utc": "16:00",
+    "coin": "LINK",
+    "side": "SHORT",
+    "rank": 2,
+    "rvol": 10.992,
+    "width_pct": 4.04,
+    "level": 6.9085,
+    "stop": 7.1876,
+    "in_core_hours": true,
+    "accounts": {
+     "propr_2s": "unknown (account read failed)",
+     "propr_h6": "unknown (account read failed)"
+    }
+   },
+   {
+    "decision_utc": "2026-12-05T17:00Z",
+    "or_hour_utc": "16:00",
+    "coin": "LTC",
+    "side": "SHORT",
+    "rank": 3,
+    "rvol": 4.348,
+    "width_pct": 3.37,
+    "level": 31.273,
+    "stop": 32.327,
+    "in_core_hours": true,
+    "accounts": {
+     "propr_2s": "unknown (account read failed)",
+     "propr_h6": "unknown (account read failed)"
+    }
+   },
+   {
+    "decision_utc": "2026-12-05T17:00Z",
+    "or_hour_utc": "16:00",
+    "coin": "OP",
+    "side": "SHORT",
+    "rank": 4,
+    "rvol": 3.741,
+    "width_pct": 4.544,
+    "level": 0.05656,
+    "stop": 0.05913,
+    "in_core_hours": true,
+    "accounts": {
+     "propr_2s": "unknown (account read failed)",
+     "propr_h6": "unknown (account read failed)"
+    }
+   },
+   {
+    "decision_utc": "2026-12-05T17:00Z",
+    "or_hour_utc": "16:00",
+    "coin": "BNB",
+    "side": "SHORT",
+    "rank": 5,
+    "rvol": 3.011,
+    "width_pct": 3.141,
+    "level": 409.43,
+    "stop": 422.29,
+    "in_core_hours": true,
+    "accounts": {
+     "propr_2s": "unknown (account read failed)",
+     "propr_h6": "unknown (account read failed)"
+    }
+   },
+   {
+    "decision_utc": "2026-12-05T17:00Z",
+    "or_hour_utc": "16:00",
+    "coin": "WLD",
+    "side": "SHORT",
+    "rank": 6,
+    "rvol": 2.649,
+    "width_pct": 5.439,
+    "level": 0.17797,
+    "stop": 0.18765,
+    "in_core_hours": true,
+    "accounts": {
+     "propr_2s": "unknown (account read failed)",
+     "propr_h6": "unknown (account read failed)"
+    }
+   },
+   {
+    "decision_utc": "2026-12-05T17:00Z",
+    "or_hour_utc": "16:00",
+    "coin": "TIA",
+    "side": "SHORT",
+    "rank": 7,
+    "rvol": 2.618,
+    "width_pct": 4.082,
+    "level": 0.22123,
+    "stop": 0.23026,
     "in_core_hours": true,
     "accounts": {
      "propr_2s": "unknown (account read failed)",
