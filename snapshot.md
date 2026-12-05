@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-05T15:58:31Z
+# Heatwave public snapshot 2026-12-05T16:03:33Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,7 +8,7 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-05T15:57:58+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-05T16:02:54+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
 | coinbase | SHADOW (real orders blocked) | 11.984% |  | 1 | 2026-12-05T15:56:30Z |  |
 
@@ -17,30 +17,12 @@ percent of each account's start and R; no dollar amounts, no account IDs
 | Account | Coin | Side | Entry | Mark | R | BE trigger | BE moved | Time exit | Stop order | TP order |
 |---|---|---|---|---|---|---|---|---|---|---|
 
-## Signal scan 2026-12-05T02:00Z .. 2026-12-05T15:00Z (decision times)
+## Signal scan 2026-12-05T03:00Z .. 2026-12-05T16:00Z (decision times)
 
 qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side
 
 | Decision | Coin | Side | Rank | RVOL | Width % | propr_2s | propr_h6 | Replay be075 |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-05T02:00Z | SUI | SHORT | 1 | 13.778 | 3.727 | unknown (account read failed) | unknown (account read failed) | none |
-| 2026-12-05T02:00Z | TIA | SHORT | 2 | 12.665 | 3.728 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | ZEC | SHORT | 3 | 11.968 | 10.535 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | BNB | SHORT | 4 | 9.494 | 2.766 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | LINK | SHORT | 5 | 8.734 | 3.586 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | ARB | SHORT | 6 | 8.12 | 5.342 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | DOGE | SHORT | 7 | 8.093 | 3.855 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | BTC | SHORT | 8 | 5.866 | 4.094 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | HYPE | SHORT | 9 | 5.209 | 4.635 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | ETH | SHORT | 10 | 5.203 | 3.136 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | OP | SHORT | 11 | 5.134 | 3.522 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | APT | SHORT | 12 | 4.924 | 4.21 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | AAVE | SHORT | 13 | 4.311 | 3.662 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | NEAR | SHORT | 14 | 4.277 | 5.269 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | XLM | SHORT | 15 | 3.764 | 2.624 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | ADA | SHORT | 16 | 3.61 | 2.801 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | SOL | SHORT | 17 | 3.469 | 4.03 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T02:00Z | INJ | SHORT | 18 | 3.017 | 3.993 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-05T03:00Z | ZEC | LONG | 1 | 5.264 | 9.346 | unknown (account read failed) | unknown (account read failed) | closed -1.0089R |
 | 2026-12-05T03:00Z | XLM | SHORT | 1 | 17.917 | 3.209 | unknown (account read failed) | unknown (account read failed) | none |
 | 2026-12-05T03:00Z | TIA | SHORT | 2 | 15.063 | 6.265 | unknown (account read failed) | unknown (account read failed) |  |
@@ -107,7 +89,7 @@ qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor take
 | 2026-12-05T12:00Z | OP | SHORT | 7 | 2.959 | 3.931 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-05T12:00Z | DOGE | SHORT | 8 | 2.733 | 2.498 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-05T12:00Z | SUI | SHORT | 9 | 2.501 | 2.46 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T13:00Z | ETH | SHORT | 1 | 9.581 | 8.939 | unknown (account read failed) | unknown (account read failed) | open -0.214R so far |
+| 2026-12-05T13:00Z | ETH | SHORT | 1 | 9.581 | 8.939 | unknown (account read failed) | unknown (account read failed) | open -0.196R so far |
 | 2026-12-05T13:00Z | BNB | SHORT | 2 | 8.467 | 5.171 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-05T13:00Z | DOGE | SHORT | 3 | 7.789 | 6.448 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-05T13:00Z | OP | SHORT | 4 | 7.178 | 6.905 | unknown (account read failed) | unknown (account read failed) |  |
@@ -144,8 +126,10 @@ qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor take
 | 2026-12-05T14:00Z | SOL | SHORT | 15 | 2.743 | 4.402 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-05T14:00Z | AAVE | SHORT | 16 | 2.65 | 4.881 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-05T14:00Z | NEAR | SHORT | 17 | 2.607 | 7.744 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-05T15:00Z | OP | SHORT | 1 | 7.195 | 3.229 | unknown (account read failed) | unknown (account read failed) | open 0.169R so far |
+| 2026-12-05T15:00Z | OP | SHORT | 1 | 7.195 | 3.229 | unknown (account read failed) | unknown (account read failed) | open 0.126R so far |
 | 2026-12-05T15:00Z | AAVE | SHORT | 2 | 2.979 | 3.389 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-05T15:00Z | ADA | SHORT | 3 | 2.708 | 3.058 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-05T15:00Z | DOGE | SHORT | 4 | 2.539 | 3.829 | unknown (account read failed) | unknown (account read failed) |  |
+| 2026-12-05T16:00Z | DOGE | SHORT | 1 | 11.436 | 3.539 | unknown (account read failed) | unknown (account read failed) | pending |
+| 2026-12-05T16:00Z | LINK | SHORT | 2 | 5.717 | 3.201 | unknown (account read failed) | unknown (account read failed) |  |
 
