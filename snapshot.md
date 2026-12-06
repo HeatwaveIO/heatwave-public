@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-06T11:58:37Z
+# Heatwave public snapshot 2026-12-06T12:03:33Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,7 +8,7 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-06T11:57:55+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-06T12:02:57+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
 | coinbase | SHADOW (real orders blocked) | 9.656% |  | 0 | 2026-12-06T11:56:30Z |  |
 
@@ -17,13 +17,16 @@ percent of each account's start and R; no dollar amounts, no account IDs
 | Account | Coin | Side | Entry | Mark | R | BE trigger | BE moved | Time exit | Stop order | TP order |
 |---|---|---|---|---|---|---|---|---|---|---|
 
-## Signal scan 2026-12-05T22:00Z .. 2026-12-06T11:00Z (decision times)
+## Signal scan 2026-12-05T23:00Z .. 2026-12-06T12:00Z (decision times)
 
 qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side
 
 | Decision | Coin | Side | Rank | RVOL | Width % | propr_2s | propr_h6 | Replay be075 |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-06T02:00Z | SOL | LONG | 1 | 2.759 | 2.813 | unknown (account read failed) | unknown (account read failed) | open 0.746R so far |
-| 2026-12-06T11:00Z | APT | LONG | 1 | 13.693 | 4.19 | unknown (account read failed) | unknown (account read failed) | open -0.082R so far |
+| 2026-12-06T02:00Z | SOL | LONG | 1 | 2.759 | 2.813 | unknown (account read failed) | unknown (account read failed) | closed 0.7158R |
+| 2026-12-06T11:00Z | APT | LONG | 1 | 13.693 | 4.19 | unknown (account read failed) | unknown (account read failed) | open 0.031R so far |
 | 2026-12-06T11:00Z | ARB | LONG | 2 | 2.534 | 4.699 | unknown (account read failed) | unknown (account read failed) |  |
+| 2026-12-06T12:00Z | OP | LONG | 1 | 8.141 | 2.772 | unknown (account read failed) | unknown (account read failed) | pending |
+| 2026-12-06T12:00Z | ARB | LONG | 2 | 7.281 | 5.119 | unknown (account read failed) | unknown (account read failed) |  |
+| 2026-12-06T12:00Z | APT | LONG | 3 | 2.74 | 2.748 | unknown (account read failed) | unknown (account read failed) |  |
 
