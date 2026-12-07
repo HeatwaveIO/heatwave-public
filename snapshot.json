@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T16:38:37Z",
+ "generated_utc": "2026-12-07T16:43:32Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-07T16:37:59+00:00",
+   "last_cycle_utc": "2026-12-07T16:42:58+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -36,32 +36,32 @@
    "orb_exec_last": {
     "type": "intent",
     "day": "2026-12-07",
-    "at": "2026-12-07T16:01:04+00:00"
+    "at": "2026-12-07T16:41:04+00:00"
    },
    "configA_sleeve": {
     "version": "orbA.1",
-    "at": "2026-12-07T16:36:03+00:00",
+    "at": "2026-12-07T16:41:04+00:00",
     "day": "2026-12-07",
     "picks": [
      "SOXS",
      "UVXY"
     ],
-    "equity_pct_vs_sleeve_start": 26.27,
-    "closed": 18,
+    "equity_pct_vs_sleeve_start": 27.351,
+    "closed": 19,
     "legs": {
      "UVXY": {
       "day": "2026-12-07",
-      "status": "open",
+      "status": "closed",
       "limit": 20.62,
       "fill": 20.62,
       "stop": 19.89,
       "target": 21.715,
-      "exit": null,
-      "exit_why": null,
-      "net_R": null,
+      "exit": 21.78,
+      "exit_why": "target",
+      "net_R": 1.589,
       "oid": "dba0da54-bfe1-4f8c-b60f-e01ee8436707",
-      "stop_oid": "76f1ffd7-a481-4b36-b87d-0eeeb4df27c0",
-      "exit_oid": null
+      "stop_oid": null,
+      "exit_oid": "9f2585e0-bee9-4441-8a64-d7b4a773f2fa"
      }
     }
    }
@@ -69,8 +69,8 @@
   "coinbase": {
    "account": "coinbase",
    "mode": "SHADOW (real orders blocked)",
-   "as_of": "2026-12-07T16:36:30Z",
-   "equity_pct_vs_start": 9.176,
+   "as_of": "2026-12-07T16:41:30Z",
+   "equity_pct_vs_start": 9.116,
    "open": 0,
    "closed": 29,
    "wins": 11,
