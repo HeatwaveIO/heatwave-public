@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-07T06:18:39Z
+# Heatwave public snapshot 2026-12-07T06:23:32Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,9 +8,9 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-07T06:17:58+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-07T06:22:56+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
-| coinbase | SHADOW (real orders blocked) | 8.548% |  | 0 | 2026-12-07T06:16:30Z |  |
+| coinbase | SHADOW (real orders blocked) | 8.586% |  | 0 | 2026-12-07T06:21:30Z |  |
 
 ## Open Propr positions
 
@@ -25,7 +25,7 @@ qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor take
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-06T17:00Z | kPEPE | LONG | 1 | 4.778 | 3.568 | unknown (account read failed) | unknown (account read failed) | none |
 | 2026-12-06T18:00Z | kPEPE | LONG | 1 | 3.801 | 3.313 | unknown (account read failed) | unknown (account read failed) | none |
-| 2026-12-07T02:00Z | ETH | LONG | 1 | 2.79 | 2.129 | unknown (account read failed) | unknown (account read failed) | open 1.026R so far |
-| 2026-12-07T03:00Z | ETH | LONG | 1 | 3.017 | 1.807 | unknown (account read failed) | unknown (account read failed) | open 0.971R so far |
+| 2026-12-07T02:00Z | ETH | LONG | 1 | 2.79 | 2.129 | unknown (account read failed) | unknown (account read failed) | open 0.881R so far |
+| 2026-12-07T03:00Z | ETH | LONG | 1 | 3.017 | 1.807 | unknown (account read failed) | unknown (account read failed) | open 0.744R so far |
 | 2026-12-07T06:00Z | ENA | SHORT | 1 | 4.511 | 2.316 | unknown (account read failed) | unknown (account read failed) | pending |
 
