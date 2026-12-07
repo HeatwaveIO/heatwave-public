@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T15:38:40Z",
+ "generated_utc": "2026-12-07T15:43:37Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-07T15:37:58+00:00",
+   "last_cycle_utc": "2026-12-07T15:42:55+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -40,7 +40,7 @@
    },
    "configA_sleeve": {
     "version": "orbA.1",
-    "at": "2026-12-07T15:36:03+00:00",
+    "at": "2026-12-07T15:41:03+00:00",
     "day": "2026-12-07",
     "picks": [
      "SOXS",
@@ -54,8 +54,8 @@
   "coinbase": {
    "account": "coinbase",
    "mode": "SHADOW (real orders blocked)",
-   "as_of": "2026-12-07T15:36:30Z",
-   "equity_pct_vs_start": 10.276,
+   "as_of": "2026-12-07T15:41:30Z",
+   "equity_pct_vs_start": 10.502,
    "open": 0,
    "closed": 29,
    "wins": 12,
@@ -151,16 +151,14 @@
      "propr_h6": "unknown (account read failed)"
     },
     "replay_be075": {
-     "status": "open",
+     "status": "closed",
      "entry_utc": "2026-12-07T11:55Z",
      "entry": 0.091156,
-     "exit_utc": null,
-     "exit": null,
-     "exit_kind": null,
+     "exit_utc": "2026-12-07T15:38Z",
+     "exit": 0.091051,
+     "exit_kind": "trailed_stop",
      "breakeven_utc": "2026-12-07T12:48Z",
-     "net_R": null,
-     "mark": 0.090918,
-     "r_so_far": 0.114
+     "net_R": 0.0152
     }
    },
    {
