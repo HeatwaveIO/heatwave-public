@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-07T05:58:37Z
+# Heatwave public snapshot 2026-12-07T06:03:37Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,7 +8,7 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-07T05:57:55+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-07T06:02:59+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
 | coinbase | SHADOW (real orders blocked) | 8.694% |  | 0 | 2026-12-07T05:56:30Z |  |
 
@@ -17,16 +17,15 @@ percent of each account's start and R; no dollar amounts, no account IDs
 | Account | Coin | Side | Entry | Mark | R | BE trigger | BE moved | Time exit | Stop order | TP order |
 |---|---|---|---|---|---|---|---|---|---|---|
 
-## Signal scan 2026-12-06T16:00Z .. 2026-12-07T05:00Z (decision times)
+## Signal scan 2026-12-06T17:00Z .. 2026-12-07T06:00Z (decision times)
 
 qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side
 
 | Decision | Coin | Side | Rank | RVOL | Width % | propr_2s | propr_h6 | Replay be075 |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-06T16:00Z | APT | LONG | 1 | 8.757 | 3.846 | unknown (account read failed) | unknown (account read failed) | closed -1.0217R |
-| 2026-12-06T16:00Z | SUI | LONG | 2 | 3.719 | 2.323 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-06T17:00Z | kPEPE | LONG | 1 | 4.778 | 3.568 | unknown (account read failed) | unknown (account read failed) | none |
 | 2026-12-06T18:00Z | kPEPE | LONG | 1 | 3.801 | 3.313 | unknown (account read failed) | unknown (account read failed) | none |
-| 2026-12-07T02:00Z | ETH | LONG | 1 | 2.79 | 2.129 | unknown (account read failed) | unknown (account read failed) | open 0.839R so far |
-| 2026-12-07T03:00Z | ETH | LONG | 1 | 3.017 | 1.807 | unknown (account read failed) | unknown (account read failed) | open 0.678R so far |
+| 2026-12-07T02:00Z | ETH | LONG | 1 | 2.79 | 2.129 | unknown (account read failed) | unknown (account read failed) | open 0.873R so far |
+| 2026-12-07T03:00Z | ETH | LONG | 1 | 3.017 | 1.807 | unknown (account read failed) | unknown (account read failed) | open 0.731R so far |
+| 2026-12-07T06:00Z | ENA | SHORT | 1 | 4.511 | 2.316 | unknown (account read failed) | unknown (account read failed) | pending |
 
