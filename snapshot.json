@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T12:58:37Z",
+ "generated_utc": "2026-12-07T13:03:35Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-07T12:57:57+00:00",
+   "last_cycle_utc": "2026-12-07T13:02:55+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -79,10 +79,9 @@
   }
  },
  "signal_scan_12h": {
-  "window": "2026-12-06T23:00Z .. 2026-12-07T12:00Z (decision times)",
+  "window": "2026-12-07T00:00Z .. 2026-12-07T13:00Z (decision times)",
   "rule": "qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side",
   "hours_with_data": {
-   "2026-12-06T23:00Z": 25,
    "2026-12-07T00:00Z": 25,
    "2026-12-07T01:00Z": 25,
    "2026-12-07T02:00Z": 25,
@@ -95,7 +94,8 @@
    "2026-12-07T09:00Z": 25,
    "2026-12-07T10:00Z": 25,
    "2026-12-07T11:00Z": 25,
-   "2026-12-07T12:00Z": 25
+   "2026-12-07T12:00Z": 25,
+   "2026-12-07T13:00Z": 25
   },
   "signals": [
    {
@@ -174,8 +174,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-07T12:48Z",
      "net_R": null,
-     "mark": 0.089271,
-     "r_so_far": 0.9
+     "mark": 0.089167,
+     "r_so_far": 0.949
     }
    },
    {
@@ -360,6 +360,48 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null
+    }
+   },
+   {
+    "decision_utc": "2026-12-07T13:00Z",
+    "or_hour_utc": "12:00",
+    "coin": "AAVE",
+    "side": "SHORT",
+    "rank": 1,
+    "rvol": 6.087,
+    "width_pct": 1.668,
+    "level": 83.596,
+    "stop": 84.99,
+    "in_core_hours": true,
+    "accounts": {
+     "propr_2s": "unknown (account read failed)",
+     "propr_h6": "unknown (account read failed)"
+    },
+    "replay_be075": {
+     "status": "pending",
+     "entry_utc": null,
+     "entry": null,
+     "exit_utc": null,
+     "exit": null,
+     "exit_kind": null,
+     "breakeven_utc": null,
+     "net_R": null
+    }
+   },
+   {
+    "decision_utc": "2026-12-07T13:00Z",
+    "or_hour_utc": "12:00",
+    "coin": "HYPE",
+    "side": "SHORT",
+    "rank": 2,
+    "rvol": 3.066,
+    "width_pct": 3.325,
+    "level": 59.0,
+    "stop": 60.962,
+    "in_core_hours": true,
+    "accounts": {
+     "propr_2s": "unknown (account read failed)",
+     "propr_h6": "unknown (account read failed)"
     }
    }
   ]
