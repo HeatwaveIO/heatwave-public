@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T18:58:40Z",
+ "generated_utc": "2026-12-07T19:03:32Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-07T18:57:57+00:00",
+   "last_cycle_utc": "2026-12-07T19:02:53+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -40,7 +40,7 @@
    },
    "configA_sleeve": {
     "version": "orbA.1",
-    "at": "2026-12-07T18:56:04+00:00",
+    "at": "2026-12-07T19:01:04+00:00",
     "day": "2026-12-07",
     "picks": [
      "SOXS",
@@ -79,10 +79,9 @@
   }
  },
  "signal_scan_12h": {
-  "window": "2026-12-07T05:00Z .. 2026-12-07T18:00Z (decision times)",
+  "window": "2026-12-07T06:00Z .. 2026-12-07T19:00Z (decision times)",
   "rule": "qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side",
   "hours_with_data": {
-   "2026-12-07T05:00Z": 25,
    "2026-12-07T06:00Z": 25,
    "2026-12-07T07:00Z": 25,
    "2026-12-07T08:00Z": 25,
@@ -95,7 +94,8 @@
    "2026-12-07T15:00Z": 25,
    "2026-12-07T16:00Z": 25,
    "2026-12-07T17:00Z": 25,
-   "2026-12-07T18:00Z": 25
+   "2026-12-07T18:00Z": 25,
+   "2026-12-07T19:00Z": 25
   },
   "signals": [
    {
@@ -344,6 +344,48 @@
     "width_pct": 3.325,
     "level": 59.0,
     "stop": 60.962,
+    "in_core_hours": true,
+    "accounts": {
+     "propr_2s": "unknown (account read failed)",
+     "propr_h6": "unknown (account read failed)"
+    }
+   },
+   {
+    "decision_utc": "2026-12-07T19:00Z",
+    "or_hour_utc": "18:00",
+    "coin": "NEAR",
+    "side": "SHORT",
+    "rank": 1,
+    "rvol": 3.883,
+    "width_pct": 3.054,
+    "level": 2.764,
+    "stop": 2.8484,
+    "in_core_hours": true,
+    "accounts": {
+     "propr_2s": "unknown (account read failed)",
+     "propr_h6": "unknown (account read failed)"
+    },
+    "replay_be075": {
+     "status": "pending",
+     "entry_utc": null,
+     "entry": null,
+     "exit_utc": null,
+     "exit": null,
+     "exit_kind": null,
+     "breakeven_utc": null,
+     "net_R": null
+    }
+   },
+   {
+    "decision_utc": "2026-12-07T19:00Z",
+    "or_hour_utc": "18:00",
+    "coin": "DOGE",
+    "side": "SHORT",
+    "rank": 2,
+    "rvol": 2.502,
+    "width_pct": 1.66,
+    "level": 0.048728,
+    "stop": 0.049537,
     "in_core_hours": true,
     "accounts": {
      "propr_2s": "unknown (account read failed)",
