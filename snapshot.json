@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T20:58:30Z",
+ "generated_utc": "2026-12-08T21:03:36Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-08T20:57:56+00:00",
+   "last_cycle_utc": "2026-12-08T21:02:58+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -64,10 +64,9 @@
   }
  },
  "signal_scan_12h": {
-  "window": "2026-12-08T07:00Z .. 2026-12-08T20:00Z (decision times)",
+  "window": "2026-12-08T08:00Z .. 2026-12-08T21:00Z (decision times)",
   "rule": "qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side",
   "hours_with_data": {
-   "2026-12-08T07:00Z": 25,
    "2026-12-08T08:00Z": 25,
    "2026-12-08T09:00Z": 25,
    "2026-12-08T10:00Z": 25,
@@ -80,7 +79,8 @@
    "2026-12-08T17:00Z": 25,
    "2026-12-08T18:00Z": 25,
    "2026-12-08T19:00Z": 25,
-   "2026-12-08T20:00Z": 25
+   "2026-12-08T20:00Z": 25,
+   "2026-12-08T21:00Z": 25
   },
   "signals": [
    {
@@ -159,7 +159,7 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-08T19:38Z",
      "net_R": null,
-     "mark": 0.10976,
+     "mark": 0.10975,
      "r_so_far": 0.704
     }
    },
@@ -187,8 +187,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-08T19:38Z",
      "net_R": null,
-     "mark": 0.10976,
-     "r_so_far": 0.438
+     "mark": 0.10975,
+     "r_so_far": 0.437
     }
    },
    {
@@ -231,8 +231,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 0.24778,
-     "r_so_far": -0.109
+     "mark": 0.24795,
+     "r_so_far": -0.129
     }
    },
    {
@@ -245,6 +245,32 @@
     "width_pct": 7.469,
     "level": 0.1134,
     "stop": 0.10493,
+    "in_core_hours": true,
+    "accounts": {
+     "propr_2s": "unknown (account read failed)",
+     "propr_h6": "unknown (account read failed)"
+    },
+    "replay_be075": {
+     "status": "pending",
+     "entry_utc": null,
+     "entry": null,
+     "exit_utc": null,
+     "exit": null,
+     "exit_kind": null,
+     "breakeven_utc": null,
+     "net_R": null
+    }
+   },
+   {
+    "decision_utc": "2026-12-08T21:00Z",
+    "or_hour_utc": "20:00",
+    "coin": "ENA",
+    "side": "LONG",
+    "rank": 1,
+    "rvol": 10.545,
+    "width_pct": 2.621,
+    "level": 0.11179,
+    "stop": 0.10886,
     "in_core_hours": true,
     "accounts": {
      "propr_2s": "unknown (account read failed)",
