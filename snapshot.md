@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-08T01:58:40Z
+# Heatwave public snapshot 2026-12-08T02:03:37Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,7 +8,7 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-08T01:57:58+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-08T02:02:59+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
 | coinbase | SHADOW (real orders blocked) | 9.78% |  | 0 | 2026-12-08T01:56:30Z |  |
 
@@ -17,13 +17,12 @@ percent of each account's start and R; no dollar amounts, no account IDs
 | Account | Coin | Side | Entry | Mark | R | BE trigger | BE moved | Time exit | Stop order | TP order |
 |---|---|---|---|---|---|---|---|---|---|---|
 
-## Signal scan 2026-12-07T12:00Z .. 2026-12-08T01:00Z (decision times)
+## Signal scan 2026-12-07T13:00Z .. 2026-12-08T02:00Z (decision times)
 
 qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side
 
 | Decision | Coin | Side | Rank | RVOL | Width % | propr_2s | propr_h6 | Replay be075 |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-07T12:00Z | LTC | LONG | 1 | 4.004 | 1.525 | unknown (account read failed) | unknown (account read failed) | closed -1.0524R |
 | 2026-12-07T13:00Z | AAVE | SHORT | 1 | 6.087 | 1.668 | unknown (account read failed) | unknown (account read failed) | closed -1.0531R |
 | 2026-12-07T13:00Z | HYPE | SHORT | 2 | 3.066 | 3.325 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-07T19:00Z | NEAR | SHORT | 1 | 3.883 | 3.054 | unknown (account read failed) | unknown (account read failed) | none |
