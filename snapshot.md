@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-08T07:58:37Z
+# Heatwave public snapshot 2026-12-08T08:03:30Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,7 +8,7 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-08T07:57:57+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-08T08:02:57+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
 | coinbase | SHADOW (real orders blocked) | 9.46% |  | 0 | 2026-12-08T07:56:30Z |  |
 
@@ -17,7 +17,7 @@ percent of each account's start and R; no dollar amounts, no account IDs
 | Account | Coin | Side | Entry | Mark | R | BE trigger | BE moved | Time exit | Stop order | TP order |
 |---|---|---|---|---|---|---|---|---|---|---|
 
-## Signal scan 2026-12-07T18:00Z .. 2026-12-08T07:00Z (decision times)
+## Signal scan 2026-12-07T19:00Z .. 2026-12-08T08:00Z (decision times)
 
 qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side
 
@@ -26,4 +26,5 @@ qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor take
 | 2026-12-07T19:00Z | NEAR | SHORT | 1 | 3.883 | 3.054 | unknown (account read failed) | unknown (account read failed) | none |
 | 2026-12-07T19:00Z | DOGE | SHORT | 2 | 2.502 | 1.66 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-07T21:00Z | NEAR | LONG | 1 | 3.391 | 1.833 | unknown (account read failed) | unknown (account read failed) | closed -0.0068R |
+| 2026-12-08T08:00Z | kPEPE | LONG | 1 | 3.601 | 1.581 | unknown (account read failed) | unknown (account read failed) | pending |
 
