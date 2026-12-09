@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-09T23:13:30Z
+# Heatwave public snapshot 2026-12-09T23:18:34Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,9 +8,9 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-09T23:12:58+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-09T23:17:56+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
-| coinbase | SHADOW (real orders blocked) | 7.834% |  | 0 | 2026-12-09T22:56:30Z |  |
+| coinbase | SHADOW (real orders blocked) | 7.834% |  | 0 | 2026-12-09T23:16:30Z |  |
 
 ## Open Propr positions
 
@@ -26,7 +26,7 @@ qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor take
 | 2026-12-09T12:00Z | ENA | LONG | 1 | 2.8 | 1.539 | unknown (account read failed) | unknown (account read failed) | closed -0.0036R |
 | 2026-12-09T13:00Z | ENA | LONG | 1 | 3.199 | 3.8 | unknown (account read failed) | unknown (account read failed) | closed -1.0211R |
 | 2026-12-09T13:00Z | OP | SHORT | 1 | 3.604 | 1.787 | unknown (account read failed) | unknown (account read failed) | closed -0.0683R |
-| 2026-12-09T17:00Z | ENA | LONG | 1 | 2.532 | 2.086 | unknown (account read failed) | unknown (account read failed) | pending |
+| 2026-12-09T17:00Z | ENA | LONG | 1 | 2.532 | 2.086 | unknown (account read failed) | unknown (account read failed) | none |
 | 2026-12-09T18:00Z | OP | SHORT | 1 | 3.455 | 2.827 | unknown (account read failed) | unknown (account read failed) | closed -1.0331R |
 | 2026-12-09T19:00Z | ENA | LONG | 1 | 3.485 | 2.208 | unknown (account read failed) | unknown (account read failed) | pending |
 | 2026-12-09T20:00Z | kPEPE | LONG | 1 | 5.766 | 2.095 | unknown (account read failed) | unknown (account read failed) | closed 0.008R |
