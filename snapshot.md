@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-09T15:33:34Z
+# Heatwave public snapshot 2026-12-09T15:38:40Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,9 +8,9 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-09T15:33:00+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-09T15:37:58+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
-| coinbase | SHADOW (real orders blocked) | 7.832% |  | 0 | 2026-12-09T15:26:30Z |  |
+| coinbase | SHADOW (real orders blocked) | 7.832% |  | 0 | 2026-12-09T15:36:30Z |  |
 
 ## Open Propr positions
 
@@ -32,7 +32,7 @@ qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor take
 | 2026-12-09T08:00Z | BNB | LONG | 4 | 2.63 | 1.629 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-09T09:00Z | ENA | LONG | 1 | 8.306 | 1.657 | unknown (account read failed) | unknown (account read failed) | closed -1.0582R |
 | 2026-12-09T09:00Z | NEAR | SHORT | 1 | 5.589 | 3.079 | unknown (account read failed) | unknown (account read failed) | none |
-| 2026-12-09T12:00Z | ENA | LONG | 1 | 2.8 | 1.539 | unknown (account read failed) | unknown (account read failed) | open 1.292R so far |
-| 2026-12-09T13:00Z | ENA | LONG | 1 | 3.199 | 3.8 | unknown (account read failed) | unknown (account read failed) | replay unavailable |
+| 2026-12-09T12:00Z | ENA | LONG | 1 | 2.8 | 1.539 | unknown (account read failed) | unknown (account read failed) | open 1.006R so far |
+| 2026-12-09T13:00Z | ENA | LONG | 1 | 3.199 | 3.8 | unknown (account read failed) | unknown (account read failed) | open -0.117R so far |
 | 2026-12-09T13:00Z | OP | SHORT | 1 | 3.604 | 1.787 | unknown (account read failed) | unknown (account read failed) | pending |
 
