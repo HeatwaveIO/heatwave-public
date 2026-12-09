@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-09T02:58:40Z
+# Heatwave public snapshot 2026-12-09T03:03:40Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,7 +8,7 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-09T02:57:58+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-09T03:02:58+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
 | coinbase | SHADOW (real orders blocked) | 10.048% |  | 0 | 2026-12-09T02:56:30Z |  |
 
@@ -17,20 +17,22 @@ percent of each account's start and R; no dollar amounts, no account IDs
 | Account | Coin | Side | Entry | Mark | R | BE trigger | BE moved | Time exit | Stop order | TP order |
 |---|---|---|---|---|---|---|---|---|---|---|
 
-## Signal scan 2026-12-08T13:00Z .. 2026-12-09T02:00Z (decision times)
+## Signal scan 2026-12-08T14:00Z .. 2026-12-09T03:00Z (decision times)
 
 qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side
 
 | Decision | Coin | Side | Rank | RVOL | Width % | propr_2s | propr_h6 | Replay be075 |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-08T18:00Z | ENA | LONG | 1 | 6.59 | 7.448 | unknown (account read failed) | unknown (account read failed) | open 0.462R so far |
+| 2026-12-08T18:00Z | ENA | LONG | 1 | 6.59 | 7.448 | unknown (account read failed) | unknown (account read failed) | open 0.429R so far |
 | 2026-12-08T19:00Z | ENA | LONG | 1 | 14.114 | 7.863 | unknown (account read failed) | unknown (account read failed) | closed 0.0394R |
 | 2026-12-08T19:00Z | AAVE | LONG | 2 | 4.276 | 2.546 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-08T19:00Z | TIA | SHORT | 1 | 4.921 | 3.642 | unknown (account read failed) | unknown (account read failed) | open 0.535R so far |
+| 2026-12-08T19:00Z | TIA | SHORT | 1 | 4.921 | 3.642 | unknown (account read failed) | unknown (account read failed) | open 0.537R so far |
 | 2026-12-08T20:00Z | ENA | LONG | 1 | 27.538 | 7.469 | unknown (account read failed) | unknown (account read failed) | none |
 | 2026-12-08T21:00Z | ENA | LONG | 1 | 10.545 | 2.621 | unknown (account read failed) | unknown (account read failed) | closed -1.0305R |
 | 2026-12-08T22:00Z | ENA | LONG | 1 | 6.369 | 2.273 | unknown (account read failed) | unknown (account read failed) | closed -1.0352R |
 | 2026-12-08T23:00Z | ENA | LONG | 1 | 4.076 | 2.614 | unknown (account read failed) | unknown (account read failed) | closed -1.0394R |
 | 2026-12-09T01:00Z | ENA | LONG | 1 | 3.168 | 2.663 | unknown (account read failed) | unknown (account read failed) | pending |
 | 2026-12-09T02:00Z | ENA | LONG | 1 | 10.633 | 4.233 | unknown (account read failed) | unknown (account read failed) | pending |
+| 2026-12-09T03:00Z | ENA | LONG | 1 | 3.069 | 2.073 | unknown (account read failed) | unknown (account read failed) | pending |
+| 2026-12-09T03:00Z | LINK | SHORT | 1 | 3.949 | 1.804 | unknown (account read failed) | unknown (account read failed) | pending |
 
