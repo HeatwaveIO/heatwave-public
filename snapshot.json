@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T16:58:35Z",
+ "generated_utc": "2026-12-09T17:03:40Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-09T16:57:56+00:00",
+   "last_cycle_utc": "2026-12-09T17:02:58+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -40,7 +40,7 @@
    },
    "configA_sleeve": {
     "version": "orbA.1",
-    "at": "2026-12-09T16:56:03+00:00",
+    "at": "2026-12-09T17:01:04+00:00",
     "day": "2026-12-09",
     "picks": [
      "SOXS",
@@ -64,10 +64,9 @@
   }
  },
  "signal_scan_12h": {
-  "window": "2026-12-09T03:00Z .. 2026-12-09T16:00Z (decision times)",
+  "window": "2026-12-09T04:00Z .. 2026-12-09T17:00Z (decision times)",
   "rule": "qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side",
   "hours_with_data": {
-   "2026-12-09T03:00Z": 25,
    "2026-12-09T04:00Z": 25,
    "2026-12-09T05:00Z": 25,
    "2026-12-09T06:00Z": 25,
@@ -80,61 +79,10 @@
    "2026-12-09T13:00Z": 25,
    "2026-12-09T14:00Z": 25,
    "2026-12-09T15:00Z": 25,
-   "2026-12-09T16:00Z": 25
+   "2026-12-09T16:00Z": 25,
+   "2026-12-09T17:00Z": 25
   },
   "signals": [
-   {
-    "decision_utc": "2026-12-09T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "ENA",
-    "side": "LONG",
-    "rank": 1,
-    "rvol": 3.069,
-    "width_pct": 2.073,
-    "level": 0.10853,
-    "stop": 0.10628,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    },
-    "replay_be075": {
-     "status": "none",
-     "entry_utc": null,
-     "entry": null,
-     "exit_utc": null,
-     "exit": null,
-     "exit_kind": null,
-     "breakeven_utc": null,
-     "net_R": null
-    }
-   },
-   {
-    "decision_utc": "2026-12-09T03:00Z",
-    "or_hour_utc": "02:00",
-    "coin": "LINK",
-    "side": "SHORT",
-    "rank": 1,
-    "rvol": 3.949,
-    "width_pct": 1.804,
-    "level": 7.1604,
-    "stop": 7.2896,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    },
-    "replay_be075": {
-     "status": "closed",
-     "entry_utc": "2026-12-09T03:22Z",
-     "entry": 7.1604,
-     "exit_utc": "2026-12-09T07:08Z",
-     "exit": 7.2896,
-     "exit_kind": "stop",
-     "breakeven_utc": null,
-     "net_R": -1.0443
-    }
-   },
    {
     "decision_utc": "2026-12-09T08:00Z",
     "or_hour_utc": "07:00",
@@ -311,8 +259,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 0.10316,
-     "r_so_far": -0.527
+     "mark": 0.10314,
+     "r_so_far": -0.533
     }
    },
    {
@@ -325,6 +273,32 @@
     "width_pct": 1.787,
     "level": 0.061,
     "stop": 0.06209,
+    "in_core_hours": true,
+    "accounts": {
+     "propr_2s": "unknown (account read failed)",
+     "propr_h6": "unknown (account read failed)"
+    },
+    "replay_be075": {
+     "status": "pending",
+     "entry_utc": null,
+     "entry": null,
+     "exit_utc": null,
+     "exit": null,
+     "exit_kind": null,
+     "breakeven_utc": null,
+     "net_R": null
+    }
+   },
+   {
+    "decision_utc": "2026-12-09T17:00Z",
+    "or_hour_utc": "16:00",
+    "coin": "ENA",
+    "side": "LONG",
+    "rank": 1,
+    "rvol": 2.532,
+    "width_pct": 2.086,
+    "level": 0.10499,
+    "stop": 0.1028,
     "in_core_hours": true,
     "accounts": {
      "propr_2s": "unknown (account read failed)",
