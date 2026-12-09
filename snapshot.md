@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-09T21:08:32Z
+# Heatwave public snapshot 2026-12-09T21:13:34Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,7 +8,7 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-09T21:07:56+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-09T21:12:59+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
 | coinbase | SHADOW (real orders blocked) | 7.834% |  | 0 | 2026-12-09T20:56:30Z |  |
 
@@ -35,7 +35,7 @@ qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor take
 | 2026-12-09T17:00Z | ENA | LONG | 1 | 2.532 | 2.086 | unknown (account read failed) | unknown (account read failed) | pending |
 | 2026-12-09T18:00Z | OP | SHORT | 1 | 3.455 | 2.827 | unknown (account read failed) | unknown (account read failed) | closed -1.0331R |
 | 2026-12-09T19:00Z | ENA | LONG | 1 | 3.485 | 2.208 | unknown (account read failed) | unknown (account read failed) | pending |
-| 2026-12-09T20:00Z | kPEPE | LONG | 1 | 5.766 | 2.095 | unknown (account read failed) | unknown (account read failed) | open 0.145R so far |
+| 2026-12-09T20:00Z | kPEPE | LONG | 1 | 5.766 | 2.095 | unknown (account read failed) | unknown (account read failed) | open 0.174R so far |
 | 2026-12-09T20:00Z | DOGE | SHORT | 1 | 9.258 | 2.808 | unknown (account read failed) | unknown (account read failed) | pending |
 | 2026-12-09T20:00Z | OP | SHORT | 2 | 8.182 | 4.11 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-09T20:00Z | XLM | SHORT | 3 | 7.803 | 2.189 | unknown (account read failed) | unknown (account read failed) |  |
