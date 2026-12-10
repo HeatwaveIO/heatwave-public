@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-10T14:58:34Z",
+ "generated_utc": "2026-12-10T15:03:30Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-10T14:57:57+00:00",
+   "last_cycle_utc": "2026-12-10T15:02:57+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -40,7 +40,7 @@
    },
    "configA_sleeve": {
     "version": "orbA.1",
-    "at": "2026-12-10T14:56:03+00:00",
+    "at": "2026-12-10T15:01:02+00:00",
     "day": "2026-12-10",
     "picks": [],
     "equity_pct_vs_sleeve_start": 27.351,
@@ -61,10 +61,9 @@
   }
  },
  "signal_scan_12h": {
-  "window": "2026-12-10T01:00Z .. 2026-12-10T14:00Z (decision times)",
+  "window": "2026-12-10T02:00Z .. 2026-12-10T15:00Z (decision times)",
   "rule": "qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side",
   "hours_with_data": {
-   "2026-12-10T01:00Z": 25,
    "2026-12-10T02:00Z": 25,
    "2026-12-10T03:00Z": 25,
    "2026-12-10T04:00Z": 25,
@@ -77,7 +76,8 @@
    "2026-12-10T11:00Z": 25,
    "2026-12-10T12:00Z": 25,
    "2026-12-10T13:00Z": 25,
-   "2026-12-10T14:00Z": 25
+   "2026-12-10T14:00Z": 25,
+   "2026-12-10T15:00Z": 25
   },
   "signals": [
    {
