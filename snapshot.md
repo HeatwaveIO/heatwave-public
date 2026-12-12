@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-12T06:28:31Z
+# Heatwave public snapshot 2026-12-12T06:33:34Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,9 +8,9 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-12T06:28:00+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-12T06:32:58+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
-| coinbase | SHADOW (real orders blocked) | 5.774% |  | 0 | 2026-12-12T06:26:30Z |  |
+| coinbase | SHADOW (real orders blocked) | 5.884% |  | 0 | 2026-12-12T06:31:31Z |  |
 
 ## Open Propr positions
 
@@ -29,8 +29,8 @@ qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor take
 | 2026-12-11T18:00Z | APT | LONG | 2 | 3.329 | 2.085 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-11T18:00Z | XLM | LONG | 3 | 3.248 | 2.36 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-11T19:00Z | LTC | LONG | 1 | 10.29 | 2.337 | unknown (account read failed) | unknown (account read failed) | none |
-| 2026-12-12T03:00Z | AAVE | SHORT | 1 | 5.447 | 1.631 | unknown (account read failed) | unknown (account read failed) | open -0.382R so far |
-| 2026-12-12T04:00Z | ENA | LONG | 1 | 3.841 | 5.389 | unknown (account read failed) | unknown (account read failed) | open -0.598R so far |
+| 2026-12-12T03:00Z | AAVE | SHORT | 1 | 5.447 | 1.631 | unknown (account read failed) | unknown (account read failed) | open -0.295R so far |
+| 2026-12-12T04:00Z | ENA | LONG | 1 | 3.841 | 5.389 | unknown (account read failed) | unknown (account read failed) | open -0.601R so far |
 | 2026-12-12T05:00Z | AVAX | LONG | 1 | 9.987 | 3.184 | unknown (account read failed) | unknown (account read failed) | pending |
 | 2026-12-12T06:00Z | AAVE | SHORT | 1 | 6.079 | 1.934 | unknown (account read failed) | unknown (account read failed) | pending |
 
