@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-12T12:28:30Z
+# Heatwave public snapshot 2026-12-12T12:33:37Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,9 +8,9 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-12T12:28:00+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-12T12:32:59+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
-| coinbase | SHADOW (real orders blocked) | 5.544% |  | 0 | 2026-12-12T12:26:30Z |  |
+| coinbase | SHADOW (real orders blocked) | 5.364% |  | 0 | 2026-12-12T12:31:30Z |  |
 
 ## Open Propr positions
 
@@ -23,10 +23,10 @@ qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor take
 
 | Decision | Coin | Side | Rank | RVOL | Width % | propr_2s | propr_h6 | Replay be075 |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-12T03:00Z | AAVE | SHORT | 1 | 5.447 | 1.631 | unknown (account read failed) | unknown (account read failed) | open -0.607R so far |
+| 2026-12-12T03:00Z | AAVE | SHORT | 1 | 5.447 | 1.631 | unknown (account read failed) | unknown (account read failed) | open -0.655R so far |
 | 2026-12-12T04:00Z | ENA | LONG | 1 | 3.841 | 5.389 | unknown (account read failed) | unknown (account read failed) | closed -1.0148R |
 | 2026-12-12T05:00Z | AVAX | LONG | 1 | 9.987 | 3.184 | unknown (account read failed) | unknown (account read failed) | none |
 | 2026-12-12T06:00Z | AAVE | SHORT | 1 | 6.079 | 1.934 | unknown (account read failed) | unknown (account read failed) | none |
 | 2026-12-12T07:00Z | TIA | SHORT | 1 | 4.366 | 1.958 | unknown (account read failed) | unknown (account read failed) | closed -0.0727R |
-| 2026-12-12T08:00Z | TIA | SHORT | 1 | 5.702 | 1.878 | unknown (account read failed) | unknown (account read failed) | open 0.326R so far |
+| 2026-12-12T08:00Z | TIA | SHORT | 1 | 5.702 | 1.878 | unknown (account read failed) | unknown (account read failed) | open 0.257R so far |
 
