@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T17:58:35Z",
+ "generated_utc": "2026-12-12T18:03:35Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-12T17:57:58+00:00",
+   "last_cycle_utc": "2026-12-12T18:02:57+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -64,10 +64,9 @@
   }
  },
  "signal_scan_12h": {
-  "window": "2026-12-12T04:00Z .. 2026-12-12T17:00Z (decision times)",
+  "window": "2026-12-12T05:00Z .. 2026-12-12T18:00Z (decision times)",
   "rule": "qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side",
   "hours_with_data": {
-   "2026-12-12T04:00Z": 25,
    "2026-12-12T05:00Z": 25,
    "2026-12-12T06:00Z": 25,
    "2026-12-12T07:00Z": 25,
@@ -80,35 +79,10 @@
    "2026-12-12T14:00Z": 25,
    "2026-12-12T15:00Z": 25,
    "2026-12-12T16:00Z": 25,
-   "2026-12-12T17:00Z": 25
+   "2026-12-12T17:00Z": 25,
+   "2026-12-12T18:00Z": 25
   },
   "signals": [
-   {
-    "decision_utc": "2026-12-12T04:00Z",
-    "or_hour_utc": "03:00",
-    "coin": "ENA",
-    "side": "LONG",
-    "rank": 1,
-    "rvol": 3.841,
-    "width_pct": 5.389,
-    "level": 0.10401,
-    "stop": 0.098405,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    },
-    "replay_be075": {
-     "status": "closed",
-     "entry_utc": "2026-12-12T04:15Z",
-     "entry": 0.10401,
-     "exit_utc": "2026-12-12T11:01Z",
-     "exit": 0.098405,
-     "exit_kind": "stop",
-     "breakeven_utc": null,
-     "net_R": -1.0148
-    }
-   },
    {
     "decision_utc": "2026-12-12T05:00Z",
     "or_hour_utc": "04:00",
