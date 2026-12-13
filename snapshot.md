@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-13T16:13:40Z
+# Heatwave public snapshot 2026-12-13T16:18:34Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,9 +8,9 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-13T16:12:59+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-13T16:17:58+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
-| coinbase | SHADOW (real orders blocked) | 6.188% |  | 0 | 2026-12-13T15:56:30Z |  |
+| coinbase | SHADOW (real orders blocked) | 6.218% |  | 0 | 2026-12-13T16:16:30Z |  |
 
 ## Open Propr positions
 
@@ -29,5 +29,5 @@ qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor take
 | 2026-12-13T06:00Z | WLD | LONG | 2 | 3.209 | 1.804 | unknown (account read failed) | unknown (account read failed) |  |
 | 2026-12-13T07:00Z | OP | LONG | 1 | 4.926 | 1.845 | unknown (account read failed) | unknown (account read failed) | none |
 | 2026-12-13T09:00Z | LTC | LONG | 1 | 2.652 | 1.56 | unknown (account read failed) | unknown (account read failed) | none |
-| 2026-12-13T10:00Z | XLM | LONG | 1 | 2.555 | 1.59 | unknown (account read failed) | unknown (account read failed) | pending |
+| 2026-12-13T10:00Z | XLM | LONG | 1 | 2.555 | 1.59 | unknown (account read failed) | unknown (account read failed) | none |
 
