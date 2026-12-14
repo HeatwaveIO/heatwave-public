@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-14T13:58:33Z
+# Heatwave public snapshot 2026-12-14T14:03:34Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,7 +8,7 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-14T13:57:57+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-14T14:03:00+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
 | coinbase | SHADOW (real orders blocked) | 5.182% |  | 0 | 2026-12-14T13:56:30Z |  |
 
@@ -17,14 +17,13 @@ percent of each account's start and R; no dollar amounts, no account IDs
 | Account | Coin | Side | Entry | Mark | R | BE trigger | BE moved | Time exit | Stop order | TP order |
 |---|---|---|---|---|---|---|---|---|---|---|
 
-## Signal scan 2026-12-14T00:00Z .. 2026-12-14T13:00Z (decision times)
+## Signal scan 2026-12-14T01:00Z .. 2026-12-14T14:00Z (decision times)
 
 qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side
 
 | Decision | Coin | Side | Rank | RVOL | Width % | propr_2s | propr_h6 | Replay be075 |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-14T00:00Z | WLD | SHORT | 1 | 2.832 | 2.638 | unknown (account read failed) | unknown (account read failed) | none |
 | 2026-12-14T03:00Z | OP | LONG | 1 | 3.883 | 2.388 | unknown (account read failed) | unknown (account read failed) | none |
 | 2026-12-14T06:00Z | LTC | LONG | 1 | 9.251 | 1.739 | unknown (account read failed) | unknown (account read failed) | none |
-| 2026-12-14T08:00Z | APT | SHORT | 1 | 3.653 | 2.187 | unknown (account read failed) | unknown (account read failed) | open -0.435R so far |
+| 2026-12-14T08:00Z | APT | SHORT | 1 | 3.653 | 2.187 | unknown (account read failed) | unknown (account read failed) | open -0.459R so far |
 
