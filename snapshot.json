@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T19:58:31Z",
+ "generated_utc": "2026-12-14T20:03:33Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-14T19:57:58+00:00",
+   "last_cycle_utc": "2026-12-14T20:03:00+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -40,7 +40,7 @@
    },
    "configA_sleeve": {
     "version": "orbA.1",
-    "at": "2026-12-14T19:56:03+00:00",
+    "at": "2026-12-14T20:01:04+00:00",
     "day": "2026-12-14",
     "picks": [
      "SNDK",
@@ -79,10 +79,9 @@
   }
  },
  "signal_scan_12h": {
-  "window": "2026-12-14T06:00Z .. 2026-12-14T19:00Z (decision times)",
+  "window": "2026-12-14T07:00Z .. 2026-12-14T20:00Z (decision times)",
   "rule": "qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side",
   "hours_with_data": {
-   "2026-12-14T06:00Z": 25,
    "2026-12-14T07:00Z": 25,
    "2026-12-14T08:00Z": 25,
    "2026-12-14T09:00Z": 25,
@@ -95,35 +94,10 @@
    "2026-12-14T16:00Z": 25,
    "2026-12-14T17:00Z": 25,
    "2026-12-14T18:00Z": 25,
-   "2026-12-14T19:00Z": 25
+   "2026-12-14T19:00Z": 25,
+   "2026-12-14T20:00Z": 25
   },
   "signals": [
-   {
-    "decision_utc": "2026-12-14T06:00Z",
-    "or_hour_utc": "05:00",
-    "coin": "LTC",
-    "side": "LONG",
-    "rank": 1,
-    "rvol": 9.251,
-    "width_pct": 1.739,
-    "level": 40.139,
-    "stop": 39.441,
-    "in_core_hours": false,
-    "accounts": {
-     "propr_2s": "unknown (account read failed)",
-     "propr_h6": "unknown (account read failed)"
-    },
-    "replay_be075": {
-     "status": "none",
-     "entry_utc": null,
-     "entry": null,
-     "exit_utc": null,
-     "exit": null,
-     "exit_kind": null,
-     "breakeven_utc": null,
-     "net_R": null
-    }
-   },
    {
     "decision_utc": "2026-12-14T08:00Z",
     "or_hour_utc": "07:00",
@@ -174,8 +148,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 4.7255,
-     "r_so_far": 0.271
+     "mark": 4.7251,
+     "r_so_far": 0.275
     }
    },
    {
@@ -202,8 +176,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 0.046982,
-     "r_so_far": -0.341
+     "mark": 0.046968,
+     "r_so_far": -0.325
     }
    },
    {
@@ -288,8 +262,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 40.362,
-     "r_so_far": -0.239
+     "mark": 40.451,
+     "r_so_far": -0.152
     }
    },
    {
