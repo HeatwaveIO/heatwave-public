@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T01:58:32Z",
+ "generated_utc": "2026-12-15T02:03:32Z",
  "source": "heatwave trading server (read-only)",
  "units": "percent of each account's start and R; no dollar amounts, no account IDs",
  "accounts": {
@@ -14,7 +14,7 @@
   "hyro_h6": {
    "account": "hyro_h6",
    "version": "h6.16-hyro",
-   "last_cycle_utc": "2026-12-15T01:58:05+00:00",
+   "last_cycle_utc": "2026-12-15T02:02:59+00:00",
    "attendance_only": true,
    "trading_days": null,
    "balance_pct_vs_start": null,
@@ -79,10 +79,9 @@
   }
  },
  "signal_scan_12h": {
-  "window": "2026-12-14T12:00Z .. 2026-12-15T01:00Z (decision times)",
+  "window": "2026-12-14T13:00Z .. 2026-12-15T02:00Z (decision times)",
   "rule": "qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor takes Top-1 per side",
   "hours_with_data": {
-   "2026-12-14T12:00Z": 25,
    "2026-12-14T13:00Z": 25,
    "2026-12-14T14:00Z": 25,
    "2026-12-14T15:00Z": 25,
@@ -95,7 +94,8 @@
    "2026-12-14T22:00Z": 25,
    "2026-12-14T23:00Z": 25,
    "2026-12-15T00:00Z": 25,
-   "2026-12-15T01:00Z": 25
+   "2026-12-15T01:00Z": 25,
+   "2026-12-15T02:00Z": 25
   },
   "signals": [
    {
@@ -114,16 +114,14 @@
      "propr_h6": "unknown (account read failed)"
     },
     "replay_be075": {
-     "status": "open",
+     "status": "closed",
      "entry_utc": "2026-12-14T16:54Z",
      "entry": 4.7522,
-     "exit_utc": null,
-     "exit": null,
-     "exit_kind": null,
+     "exit_utc": "2026-12-15T01:56Z",
+     "exit": 4.5765,
+     "exit_kind": "time",
      "breakeven_utc": "2026-12-14T20:36Z",
-     "net_R": null,
-     "mark": 4.5765,
-     "r_so_far": 1.784
+     "net_R": 1.7452
     }
    },
    {
@@ -150,8 +148,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-14T22:33Z",
      "net_R": null,
-     "mark": 0.045745,
-     "r_so_far": 1.119
+     "mark": 0.04575,
+     "r_so_far": 1.113
     }
    },
    {
@@ -210,8 +208,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-14T22:33Z",
      "net_R": null,
-     "mark": 0.19286,
-     "r_so_far": 1.448
+     "mark": 0.19263,
+     "r_so_far": 1.488
     }
    },
    {
@@ -264,8 +262,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-14T22:32Z",
      "net_R": null,
-     "mark": 2.2694,
-     "r_so_far": 1.469
+     "mark": 2.2673,
+     "r_so_far": 1.509
     }
    },
    {
@@ -292,8 +290,8 @@
      "exit_kind": null,
      "breakeven_utc": null,
      "net_R": null,
-     "mark": 631.35,
-     "r_so_far": 0.061
+     "mark": 631.6,
+     "r_so_far": 0.057
     }
    },
    {
@@ -346,8 +344,8 @@
      "exit_kind": null,
      "breakeven_utc": "2026-12-14T22:48Z",
      "net_R": null,
-     "mark": 0.19286,
-     "r_so_far": 1.218
+     "mark": 0.19263,
+     "r_so_far": 1.28
     }
    },
    {
