@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-15T16:28:40Z
+# Heatwave public snapshot 2026-12-15T16:33:30Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,9 +8,9 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-15T16:28:00+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-15T16:32:58+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
-| coinbase | SHADOW (real orders blocked) | 13.034% |  | 0 | 2026-12-15T16:26:30Z |  |
+| coinbase | SHADOW (real orders blocked) | 13.442% |  | 0 | 2026-12-15T16:31:30Z |  |
 
 ## Open Propr positions
 
