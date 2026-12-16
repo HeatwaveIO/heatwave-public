@@ -1,4 +1,4 @@
-# Heatwave public snapshot 2026-12-16T04:43:37Z
+# Heatwave public snapshot 2026-12-16T04:48:33Z
 
 percent of each account's start and R; no dollar amounts, no account IDs
 
@@ -8,9 +8,9 @@ percent of each account's start and R; no dollar amounts, no account IDs
 |---|---|---|---|---|---|---|
 | propr_2s |  | None% |  | None |  | snapshot read failed (rc 1) |
 | propr_h6 |  | None% |  | None |  | snapshot read failed (rc 1) |
-| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-16T04:43:00+00:00 | HyroError: need exactly one active Hyro trial challenge |
+| hyro_h6 | h6.16-hyro | None% |  | 0 | 2026-12-16T04:47:58+00:00 | HyroError: need exactly one active Hyro trial challenge |
 | alp100 | {'alp100_mode': 'live', 'orbA_mode': 'live'} | -0.51% |  | None | 2026-10-26T13:30:44+00:00 |  |
-| coinbase | SHADOW (real orders blocked) | 13.224% |  | 0 | 2026-12-16T04:41:30Z |  |
+| coinbase | SHADOW (real orders blocked) | 13.434% |  | 0 | 2026-12-16T04:46:30Z |  |
 
 ## Open Propr positions
 
@@ -24,10 +24,10 @@ qualifying = RVOL >= 2.5, side OR width >= 1.5%, trend agrees; the executor take
 | Decision | Coin | Side | Rank | RVOL | Width % | propr_2s | propr_h6 | Replay be075 |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-15T19:00Z | HYPE | LONG | 1 | 3.232 | 3.721 | unknown (account read failed) | unknown (account read failed) | closed -1.0307R |
-| 2026-12-16T01:00Z | TIA | LONG | 1 | 2.597 | 2.902 | unknown (account read failed) | unknown (account read failed) | open 0.829R so far |
+| 2026-12-16T01:00Z | TIA | LONG | 1 | 2.597 | 2.902 | unknown (account read failed) | unknown (account read failed) | open 0.741R so far |
 | 2026-12-16T01:00Z | ENA | SHORT | 1 | 11.19 | 2.146 | unknown (account read failed) | unknown (account read failed) | pending |
-| 2026-12-16T02:00Z | LTC | LONG | 1 | 4.861 | 2.181 | unknown (account read failed) | unknown (account read failed) | open 1.112R so far |
+| 2026-12-16T02:00Z | LTC | LONG | 1 | 4.861 | 2.181 | unknown (account read failed) | unknown (account read failed) | open 1.212R so far |
 | 2026-12-16T03:00Z | LTC | LONG | 1 | 4.624 | 4.126 | unknown (account read failed) | unknown (account read failed) | pending |
 | 2026-12-16T03:00Z | OP | LONG | 2 | 4.114 | 2.697 | unknown (account read failed) | unknown (account read failed) |  |
-| 2026-12-16T04:00Z | LTC | LONG | 1 | 2.702 | 1.855 | unknown (account read failed) | unknown (account read failed) | open 0.542R so far |
+| 2026-12-16T04:00Z | LTC | LONG | 1 | 2.702 | 1.855 | unknown (account read failed) | unknown (account read failed) | open 0.707R so far |
 
